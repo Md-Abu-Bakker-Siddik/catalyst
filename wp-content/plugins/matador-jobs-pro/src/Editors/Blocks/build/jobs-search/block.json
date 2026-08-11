@@ -1,0 +1,141 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/jobs-search",
+  "version": "1.0.0",
+  "title": "Job Search",
+  "category": "matador-jobs",
+  "icon": "search",
+  "description": "Search Jobs by keyword, ID, category, type, etc.",
+  "usesContext": [
+    "postId"
+  ],
+  "providesContext": {
+    "matador-jobs/searchFieldLabelsPosition": "labelsPosition",
+    "matador-jobs/searchFieldLabelsTextColor": "labelsTextColor",
+    "matador-jobs/searchFieldInputsPadding": "inputsPadding",
+    "matador-jobs/searchFieldInputsMargin": "inputsMargin"
+  },
+  "example": {},
+  "supports": {
+    "anchor": true,
+    "align": true,
+    "ariaLabel": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true,
+      "backgroundPosition": true,
+      "backgroundRepeat": true
+    },
+    "color": {
+      "background": true,
+      "button": true,
+      "gradients": true,
+      "heading": true,
+      "link": true,
+      "text": true
+    },
+    "dimensions": {
+      "aspectRatio": true,
+      "minHeight": true
+    },
+    "filter": {
+      "duotone": true
+    },
+    "position": {
+      "sticky": true
+    },
+    "shadow": true,
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "textAlign": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalTextTransform": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    },
+    "html": false,
+    "layout": true
+  },
+  "attributes": {
+    "labelsPosition": {
+      "type": "string",
+      "enum": [
+        "column",
+        "column-reverse",
+        "row",
+        "row-reverse"
+      ],
+      "default": "column"
+    },
+    "labelsTextColor": {
+      "type": "string",
+      "default": ""
+    },
+    "labelsBackgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputsBackgroundColor": {
+      "type": "string",
+      "default": "#FFF"
+    },
+    "inputsPlaceholderColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputsPadding": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    },
+    "inputsMargin": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    },
+    "inputsBorders": {
+      "type": "object",
+      "default": {
+        "color": "",
+        "style": "",
+        "width": "",
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "inputsBorderRadius": {
+      "type": "string",
+      "default": "0px"
+    }
+  },
+  "textdomain": "matador-jobs",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

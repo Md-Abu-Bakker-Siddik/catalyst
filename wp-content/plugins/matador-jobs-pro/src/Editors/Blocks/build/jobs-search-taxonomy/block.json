@@ -1,0 +1,62 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/jobs-search-taxonomy",
+  "version": "1.0.0",
+  "title": "Job Search Taxonomy Field",
+  "category": "matador-jobs",
+  "icon": "search",
+  "description": "The taxonomy field for the jobs search",
+  "usesContext": [
+    "matador-jobs/searchFieldInputsPadding",
+    "matador-jobs/searchFieldInputsMargin"
+  ],
+  "example": {},
+  "supports": {},
+  "attributes": {
+    "taxonomies": {
+      "type": "array",
+      "default": []
+    },
+    "chosenTaxonomy": {
+      "type": "string",
+      "default": "category"
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "inputTextColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputBackgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputPadding": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    },
+    "inputMargin": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    }
+  },
+  "textdomain": "matador-jobs",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

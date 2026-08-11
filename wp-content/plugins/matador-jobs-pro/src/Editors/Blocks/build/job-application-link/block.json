@@ -1,0 +1,86 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/job-application-link",
+  "version": "1.0.0",
+  "title": "Job Application Link",
+  "category": "matador-jobs",
+  "icon": "admin-links",
+  "description": "Display a job application link",
+  "usesContext": [
+    "postId"
+  ],
+  "example": {
+    "attributes": {
+      "postId": null,
+      "displayText": "Apply Now"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": true,
+    "ariaLabel": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true,
+      "backgroundPosition": true,
+      "backgroundRepeat": true
+    },
+    "color": {
+      "background": true,
+      "button": true,
+      "gradients": true,
+      "heading": true,
+      "link": true,
+      "text": true
+    },
+    "dimensions": {
+      "aspectRatio": true,
+      "minHeight": true
+    },
+    "filter": {
+      "duotone": true
+    },
+    "position": {
+      "sticky": true
+    },
+    "shadow": true,
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "textAlign": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalTextTransform": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    },
+    "html": false
+  },
+  "attributes": {
+    "postId": {
+      "type": "integer"
+    },
+    "displayText": {
+      "type": "string",
+      "default": "Apply Now"
+    }
+  },
+  "textdomain": "matador-jobs-job-apply-link",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

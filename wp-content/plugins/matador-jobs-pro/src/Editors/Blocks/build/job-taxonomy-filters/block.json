@@ -1,0 +1,106 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/job-taxonomy-filters",
+  "version": "1.0.0",
+  "title": "Job Taxonomy Filters",
+  "category": "matador-jobs",
+  "icon": "category",
+  "description": "Display a job taxonomy filter.",
+  "example": {
+    "attributes": {
+      "chosenTaxonomy": "category"
+    }
+  },
+  "supports": {
+    "anchor": true,
+    "align": true,
+    "ariaLabel": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true,
+      "backgroundPosition": true,
+      "backgroundRepeat": true
+    },
+    "color": {
+      "background": true,
+      "button": true,
+      "gradients": true,
+      "heading": true,
+      "link": true,
+      "text": true
+    },
+    "dimensions": {
+      "aspectRatio": true,
+      "minHeight": true
+    },
+    "filter": {
+      "duotone": true
+    },
+    "position": {
+      "sticky": true
+    },
+    "shadow": true,
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "textAlign": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalTextTransform": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    },
+    "html": false
+  },
+  "attributes": {
+    "taxonomies": {
+      "type": "array"
+    },
+    "chosenTaxonomy": {
+      "type": "string",
+      "default": "category"
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "displayAs": {
+      "type": "string",
+      "default": "dropdown"
+    },
+    "method": {
+      "type": "string",
+      "default": "filter"
+    },
+    "showAll": {
+      "type": "boolean",
+      "default": false
+    },
+    "orderBy": {
+      "type": "string",
+      "default": "name"
+    },
+    "hideEmpty": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "textdomain": "matador-jobs",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

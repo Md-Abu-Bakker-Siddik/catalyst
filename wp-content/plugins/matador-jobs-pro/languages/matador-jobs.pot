@@ -1,0 +1,5355 @@
+# Copyright (C) 2026 Matador Jobs
+# This file is distributed under the same license as the Matador Jobs package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Matador Jobs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-28 21:07+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../class-matador.php:218, ../src/Extension/ExtensionTrait.php:96
+msgid "No can do! You may not clone an instance of the plugin."
+msgstr ""
+
+#: ../class-matador.php:233, ../src/Extension/ExtensionTrait.php:107
+msgid "No can do! You may not unserialize an instance of the plugin."
+msgstr ""
+
+#: ../includes/class-application-handler.php:124
+msgid "Application save: nonce failed"
+msgstr ""
+
+#: ../includes/class-application-handler.php:329
+msgid "The new application save failed."
+msgstr ""
+
+#: ../includes/class-application-handler.php:334
+msgid "A candidate application could not be saved to WordPress for an unknown reason. The data is: "
+msgstr ""
+
+#. translators: Label for a person\'s name. ie: "Name: John Doe"
+#: ../includes/class-application-handler.php:457, ../includes/admin/class-settings-fields.php:719
+msgid "Name"
+msgstr ""
+
+#: ../includes/class-application-handler.php:747
+msgid "Custom Job Request"
+msgstr ""
+
+#: ../includes/class-application-handler.php:772
+msgid "Job Applied For"
+msgstr ""
+
+#: ../includes/class-application-handler.php:821, ../includes/class-application-sync.php:1400
+msgid "Message: "
+msgstr ""
+
+#: ../includes/class-application-handler.php:1001
+msgid "Function called incorrectly."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1008
+msgid "An invalid file type was uploaded."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1014
+msgid "Application cannot save resume because folder is missing or WordPress is unable to create it."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1039
+msgid "Matador Jobs cannot save application files due to server permissions error."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1126
+msgid "An applicant"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1133
+msgid "applied to"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1131
+msgid "was referred to"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1138
+msgid "a position"
+msgstr ""
+
+#. translators: number of additional positions.
+#: ../includes/class-application-handler.php:1143
+msgid "and %1$s other position(s)."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1149
+msgid "Application received."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1419
+msgid "Your Name"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1427
+msgid "Prefix"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1431
+msgid "First Name"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1439
+msgid "Middle Name"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1443
+msgid "Last Name"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1451
+msgid "Suffix"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1455, ../includes/admin/class-settings-fields.php:722
+msgid "Address"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1459
+msgid "Address (Continued)"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1463
+msgid "City"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1467, ../includes/admin/class-settings-fields.php:410
+msgid "State/Province"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1471, ../includes/admin/class-settings-fields.php:412
+msgid "Country"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1476, ../includes/admin/class-settings-fields.php:411
+msgid "ZIP/Postal Code"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1481
+msgid "Email Address"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1489
+msgid "Phone Number"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1497
+msgid "Mobile Phone Number"
+msgstr ""
+
+#. translators: User setting result for how to refer to the CV/Resume
+#: ../includes/class-application-handler.php:1505
+msgid "Upload %1$s File"
+msgstr ""
+
+#. translators: Placeholders are the user setting result for how to refer to the CV/Resume and the list of accepted file types
+#: ../includes/class-application-handler.php:1507
+msgid "Attach a %1$s file. Accepted file types are %2$s."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1515
+msgid "Upload Cover Letter"
+msgstr ""
+
+#. translators: Placeholders are list of accepted file types
+#: ../includes/class-application-handler.php:1517
+msgid "Attach a cover letter file. Accepted file types are %s."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1524
+msgid "Upload Additional  Files"
+msgstr ""
+
+#. translators: Placeholders are list of accepted file types
+#: ../includes/class-application-handler.php:1526
+msgid "Attach additional files. Accepted file types are %s."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1533
+msgid "Message to Recruiters."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1534
+msgid "Include a message to the recruiters."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1538
+msgid "Select Jobs to Apply For"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1539
+msgid "Select one or many jobs you'd like to apply for."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1543
+msgid "Types of Positions You're Interested In"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1545
+msgid "eg: Software Engineer"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1551
+msgid "LinkedIn Url Or Link To Your Portfolio"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1558
+msgid "Best way to get in touch"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1560
+msgid "eg: Email"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1567
+msgid "By submitting this application, you give us permission to store your personal information, and use it in the consideration of your fitness for the position, including sharing it with the hiring firm."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1569
+msgid "Review our Privacy Policy for more information."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1572
+msgid "You must agree to our Privacy Policy."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1580
+msgid "By submitting this application, you agree to our Terms of Service."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1582
+msgid "Review our Terms of Service for more information."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1585
+msgid "You must agree to our Terms of Service."
+msgstr ""
+
+#: ../includes/class-application-handler.php:1591
+msgid "Current Job Title"
+msgstr ""
+
+#: ../includes/class-application-handler.php:1598
+msgid "Current Company"
+msgstr ""
+
+#: ../includes/class-application-screening.php:113, ../includes/class-template-support.php:1707
+msgid "Apply"
+msgstr ""
+
+#: ../includes/class-application-screening.php:114
+msgid "Add"
+msgstr ""
+
+#: ../includes/class-application-screening.php:115
+msgid "Reject"
+msgstr ""
+
+#: ../includes/class-application-screening.php:169
+msgid "Reset"
+msgstr ""
+
+#: ../includes/class-application-sync.php:399
+msgid "Application will not be synced to Bullhorn, but to 3rd-party application processor. Application ID: "
+msgstr ""
+
+#: ../includes/class-application-sync.php:427
+msgid "Application to 3rd party application processor failed."
+msgstr ""
+
+#: ../includes/class-application-sync.php:416
+msgid "Application synced to 3rd-party application processor. Application ID: "
+msgstr ""
+
+#: ../includes/class-application-sync.php:419
+msgid "Application synced to 3rd-party application processor will now be deleted due to Privacy and Data Storage settings. Removing local candidate "
+msgstr ""
+
+#: ../includes/class-application-sync.php:440
+msgid "Starting application sync for local candidate"
+msgstr ""
+
+#: ../includes/class-application-sync.php:617
+msgid "Application cannot sync due to too little data."
+msgstr ""
+
+#: ../includes/class-application-sync.php:522
+msgid "An existing remote candidate was not found. Will create a new remote candidate"
+msgstr ""
+
+#: ../includes/class-application-sync.php:534
+msgid "Failed to create candidate"
+msgstr ""
+
+#: ../includes/class-application-sync.php:541
+msgid "A new remote candidate was created as"
+msgstr ""
+
+#: ../includes/class-application-sync.php:472
+msgid "Found and updating existing remote candidate"
+msgstr ""
+
+#: ../includes/class-application-sync.php:511
+msgid "An existing remote candidate update failed and Matador is unable to continue."
+msgstr ""
+
+#: ../includes/class-application-sync.php:509
+msgid "An existing remote candidate was not updated due to a previously logged error. Will continue without update."
+msgstr ""
+
+#: ../includes/class-application-sync.php:484
+msgid "A \"private\" candidate applied for a role and the API user is unable modify \"Private\" candidates to update the record or submit them for a role."
+msgstr ""
+
+#: ../includes/class-application-sync.php:485
+msgid "You must manually access their application in Matador Jobs and submit them for the position. Also, you should contact Bullhorn to grant your API User access to modify private candidates."
+msgstr ""
+
+#: ../includes/class-application-sync.php:606
+msgid "Completed application sync for local candidate"
+msgstr ""
+
+#: ../includes/class-application-sync.php:609
+msgid "Now will delete local candidate due to Privacy and Data Storage settings. Removing local candidate "
+msgstr ""
+
+#. translators: Placeholder 1 is for the WPID of the Application.
+#: ../includes/class-application-sync.php:667
+msgid "Application sync failed for local candidate %1$s. Data must be manually submitted to Bullhorn."
+msgstr ""
+
+#: ../includes/class-application-sync.php:650
+msgid "Application sync failed for local candidate %1$s failed permanently. Data must be manually submitted to Bullhorn."
+msgstr ""
+
+#: ../includes/class-application-sync.php:638
+msgid "Application sync failed for local candidate %1$s due to Consent Object permissions error. Will retry on next sync. Starting 24 hour candidate consent data skip."
+msgstr ""
+
+#: ../includes/class-application-sync.php:778
+msgid "Submission was not applied to a job per Application Screening selection."
+msgstr ""
+
+#: ../includes/class-application-sync.php:787
+msgid "Linked candidate to Default application with Bullhorn ID"
+msgstr ""
+
+#: ../includes/class-application-sync.php:799
+msgid "Linked candidate to an application with the Bullhorn ID of"
+msgstr ""
+
+#: ../includes/class-application-sync.php:799
+msgid "and Submission ID"
+msgstr ""
+
+#: ../includes/class-application-sync.php:841
+msgid "Unprocessable resume."
+msgstr ""
+
+#: ../includes/class-application-sync.php:856
+msgid "No resume for applicant."
+msgstr ""
+
+#: ../includes/class-application-sync.php:853
+msgid "Error on resume process from Bullhorn: "
+msgstr ""
+
+#: ../includes/class-application-sync.php:1416
+msgid "Applied via the website for this position: "
+msgstr ""
+
+#: ../includes/class-application-sync.php:1654
+msgid "Skipping candidate consent data save."
+msgstr ""
+
+#: ../includes/class-application-sync.php:1669
+msgid "Candidate accepted Privacy Policy."
+msgstr ""
+
+#: ../includes/class-application-sync.php:1685, ../includes/class-application-sync.php:1733
+msgid "Recruiting"
+msgstr ""
+
+#: ../includes/class-application-sync.php:1687
+msgid "Legal Obligation"
+msgstr ""
+
+#: ../includes/class-application-sync.php:1689, ../includes/class-application-sync.php:1737
+msgid "Web Response"
+msgstr ""
+
+#: ../includes/class-application-sync.php:1717
+msgid "Candidate accepted Terms of Service."
+msgstr ""
+
+#: ../includes/class-application-sync.php:1735
+msgid "Contract Necessity"
+msgstr ""
+
+#: ../includes/class-application.php:101
+msgctxt "Applications Post Type General Name"
+msgid "Applications"
+msgstr ""
+
+#: ../includes/class-application.php:102
+msgctxt "Applications Post Type Singular Name"
+msgid "Application"
+msgstr ""
+
+#: ../includes/class-application.php:103, ../includes/class-job-listing.php:316
+msgid "Add New"
+msgstr ""
+
+#: ../includes/class-application.php:104
+msgid "Add New Application"
+msgstr ""
+
+#: ../includes/class-application.php:105
+msgid "Edit Application"
+msgstr ""
+
+#: ../includes/class-application.php:106
+msgid "New Application"
+msgstr ""
+
+#: ../includes/class-application.php:107
+msgid "View Application"
+msgstr ""
+
+#: ../includes/class-application.php:108
+msgid "Search Applications"
+msgstr ""
+
+#: ../includes/class-application.php:109
+msgid "No Applications found"
+msgstr ""
+
+#: ../includes/class-application.php:110
+msgid "No Applications found in Trash"
+msgstr ""
+
+#: ../includes/class-application.php:112
+msgid "Applications"
+msgstr ""
+
+#: ../includes/class-application.php:113
+msgid "Application"
+msgstr ""
+
+#: ../includes/class-application.php:133
+msgid "Job Applications for the Matador Jobs Board."
+msgstr ""
+
+#: ../includes/class-application.php:195
+msgid "Sync Status"
+msgstr ""
+
+#: ../includes/class-application.php:281
+msgid "Sync Now"
+msgstr ""
+
+#: ../includes/class-application.php:281
+msgid "Re-try Sync"
+msgstr ""
+
+#: ../includes/class-application.php:393
+msgid "Held for Review"
+msgstr ""
+
+#: ../includes/class-application.php:396
+msgid "Pending"
+msgstr ""
+
+#: ../includes/class-application.php:417
+msgid "Synced"
+msgstr ""
+
+#: ../includes/class-application.php:415
+msgid "Rejected"
+msgstr ""
+
+#: ../includes/class-application.php:410, ../includes/class-application.php:406
+msgid "Synced as Bullhorn Candidate %1$s"
+msgstr ""
+
+#: ../includes/class-application.php:404, ../includes/class-application.php:641, ../includes/class-job-listing.php:936, ../includes/class-job-listing.php:997
+msgid "Open in Bullhorn"
+msgstr ""
+
+#: ../includes/class-application.php:422
+msgid "Incomplete"
+msgstr ""
+
+#: ../includes/class-application.php:425
+msgid "Automatic Sync Failed. Re-try."
+msgstr ""
+
+#: ../includes/class-application.php:428
+msgid "Unable to Sync. (Too Little Information)."
+msgstr ""
+
+#: ../includes/class-application.php:431
+msgid "Candidate exists and is marked as \"Private\" in Bullhorn. Application must be manually created."
+msgstr ""
+
+#: ../includes/class-application.php:434
+msgid "Application record was not created properly. Contact Matador Support."
+msgstr ""
+
+#: ../includes/class-application.php:482
+msgid "Attached Files"
+msgstr ""
+
+#: ../includes/class-application.php:509
+msgid "No attached files"
+msgstr ""
+
+#: ../includes/class-application.php:524
+msgid "Bullhorn Activity Log"
+msgstr ""
+
+#: ../includes/class-application.php:541
+msgid "No log"
+msgstr ""
+
+#: ../includes/class-application.php:642
+msgid "Open the Candidate in Bullhorn"
+msgstr ""
+
+#. translators: %1$s is the application ID
+#: ../includes/class-application.php:670
+msgid "A new candidate application (ID #%1$s) was received."
+msgstr ""
+
+#. translators: %1$s is the application ID
+#: ../includes/class-application.php:692
+msgid "Candidate application (ID %1$s) will not be uploaded pending review or manual processing."
+msgstr ""
+
+#: ../includes/class-application.php:688
+msgid "Candidate application (ID %1$s) will be uploaded now."
+msgstr ""
+
+#: ../includes/class-application.php:685
+msgid "Candidate application (ID %1$s) will be uploaded in the next batch."
+msgstr ""
+
+#: ../includes/class-application.php:707
+msgid "Sync Pending Now"
+msgstr ""
+
+#: ../includes/class-application.php:723
+msgid "Delete Synced"
+msgstr ""
+
+#. translators: %s is file path
+#: ../includes/class-application.php:796
+msgid "The following directory was unable to be removed as part of the delete Application routine: %s"
+msgstr ""
+
+#: ../includes/class-application.php:789
+msgid "The following directory and its files was removed as part of the delete application routine: %s"
+msgstr ""
+
+#: ../includes/class-application.php:767
+msgid "The following file was unable to be removed as part of the delete Application routine: %s"
+msgstr ""
+
+#: ../includes/class-application.php:764
+msgid "The following file was removed as part of the delete application routine: %s"
+msgstr ""
+
+#: ../includes/class-endpoints.php:132, ../includes/class-endpoints.php:281
+msgid "Forbidden"
+msgstr ""
+
+#: ../includes/class-endpoints.php:133
+msgid "An unauthorized request was made to the authorization endpoint and was blocked."
+msgstr ""
+
+#: ../includes/class-endpoints.php:142
+msgid "A valid authorization response was received. Will log in with Authorization Code"
+msgstr ""
+
+#: ../includes/class-endpoints.php:153
+msgid "Matador successfully authorized with Bullhorn as %s"
+msgstr ""
+
+#: ../includes/class-endpoints.php:173
+msgid "An authorization response from Bullhorn resulted in an error: "
+msgstr ""
+
+#: ../includes/class-endpoints.php:193
+msgid "An invalid automatic reauthorization request was processed."
+msgstr ""
+
+#: ../includes/class-endpoints.php:188
+msgid "A valid automatic reauthorization request was processed."
+msgstr ""
+
+#: ../includes/class-endpoints.php:288
+msgid "No Content"
+msgstr ""
+
+#: ../includes/class-helper.php:61
+msgid "No file path provided in get_filetype()."
+msgstr ""
+
+#: ../includes/class-helper.php:282
+msgid "Curriculum Vitae"
+msgstr ""
+
+#: ../includes/class-helper.php:285
+msgid "CV"
+msgstr ""
+
+#: ../includes/class-helper.php:289
+msgid "Resume"
+msgstr ""
+
+#. translators: placeholder 1 is the 'type' of deprecated item, ie: a function. Placeholder 2 is the old
+#: ../includes/class-helper.php:712
+msgid "Your theme or extension is using the deprecated \"%2$s\" %1$s. Please consider an alternative solution. We will remove this %1$s in a future version."
+msgstr ""
+
+#: ../includes/class-helper.php:705
+msgid "Your theme or extension is using the deprecated \"%2$s\" %1$s. Please update the %1$s to \"%3$s\". We will remove this %1$s in a future version."
+msgstr ""
+
+#: ../includes/class-helper.php:720
+msgid "Deprecation Notice"
+msgstr ""
+
+#: ../includes/class-helper.php:722
+msgid "Only you, a logged in user who can edit content, can see this notice."
+msgstr ""
+
+#: ../includes/class-helper.php:1143
+msgid "Failed to get the iso-currencies.xml file"
+msgstr ""
+
+#: ../includes/class-helper.php:1242
+msgid "Afghanistan"
+msgstr ""
+
+#: ../includes/class-helper.php:1243
+msgid "Albania"
+msgstr ""
+
+#: ../includes/class-helper.php:1244
+msgid "Åland Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1245
+msgid "Algeria"
+msgstr ""
+
+#: ../includes/class-helper.php:1246
+msgid "American Samoa"
+msgstr ""
+
+#: ../includes/class-helper.php:1247
+msgid "Andorra"
+msgstr ""
+
+#: ../includes/class-helper.php:1248
+msgid "Angola"
+msgstr ""
+
+#: ../includes/class-helper.php:1249
+msgid "Anguilla"
+msgstr ""
+
+#: ../includes/class-helper.php:1250
+msgid "Antarctica"
+msgstr ""
+
+#: ../includes/class-helper.php:1251
+msgid "Antigua and Barbuda"
+msgstr ""
+
+#: ../includes/class-helper.php:1252
+msgid "Argentina"
+msgstr ""
+
+#: ../includes/class-helper.php:1253
+msgid "Armenia"
+msgstr ""
+
+#: ../includes/class-helper.php:1254
+msgid "Aruba"
+msgstr ""
+
+#: ../includes/class-helper.php:1255
+msgid "Australia"
+msgstr ""
+
+#: ../includes/class-helper.php:1256
+msgid "Austria"
+msgstr ""
+
+#: ../includes/class-helper.php:1257
+msgid "Azerbaijan"
+msgstr ""
+
+#: ../includes/class-helper.php:1258
+msgid "Bahamas"
+msgstr ""
+
+#: ../includes/class-helper.php:1259
+msgid "Bahrain"
+msgstr ""
+
+#: ../includes/class-helper.php:1260
+msgid "Bangladesh"
+msgstr ""
+
+#: ../includes/class-helper.php:1261
+msgid "Barbados"
+msgstr ""
+
+#: ../includes/class-helper.php:1262
+msgid "Belarus"
+msgstr ""
+
+#: ../includes/class-helper.php:1263
+msgid "Belgium"
+msgstr ""
+
+#: ../includes/class-helper.php:1264
+msgid "Belize"
+msgstr ""
+
+#: ../includes/class-helper.php:1265
+msgid "Benin"
+msgstr ""
+
+#: ../includes/class-helper.php:1266
+msgid "Bermuda"
+msgstr ""
+
+#: ../includes/class-helper.php:1267
+msgid "Bhutan"
+msgstr ""
+
+#: ../includes/class-helper.php:1268
+msgid "Bolivia"
+msgstr ""
+
+#: ../includes/class-helper.php:1269
+msgid "Bonaire, Sint Eustatius and Saba"
+msgstr ""
+
+#: ../includes/class-helper.php:1270
+msgid "Bosnia and Herzegovina"
+msgstr ""
+
+#: ../includes/class-helper.php:1271
+msgid "Botswana"
+msgstr ""
+
+#: ../includes/class-helper.php:1272
+msgid "Bouvet Island"
+msgstr ""
+
+#: ../includes/class-helper.php:1273
+msgid "Brazil"
+msgstr ""
+
+#: ../includes/class-helper.php:1274
+msgid "British Indian Ocean Territory"
+msgstr ""
+
+#: ../includes/class-helper.php:1275
+msgid "Brunei"
+msgstr ""
+
+#: ../includes/class-helper.php:1276
+msgid "Bulgaria"
+msgstr ""
+
+#: ../includes/class-helper.php:1277
+msgid "Burkina Faso"
+msgstr ""
+
+#: ../includes/class-helper.php:1278
+msgid "Burundi"
+msgstr ""
+
+#: ../includes/class-helper.php:1279
+msgid "Cabo Verde"
+msgstr ""
+
+#: ../includes/class-helper.php:1280
+msgid "Cambodia"
+msgstr ""
+
+#: ../includes/class-helper.php:1281
+msgid "Cameroon"
+msgstr ""
+
+#: ../includes/class-helper.php:1282
+msgid "Canada"
+msgstr ""
+
+#: ../includes/class-helper.php:1283
+msgid "Cayman Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1284
+msgid "Central African Republic"
+msgstr ""
+
+#: ../includes/class-helper.php:1285
+msgid "Chad"
+msgstr ""
+
+#: ../includes/class-helper.php:1286
+msgid "Chile"
+msgstr ""
+
+#: ../includes/class-helper.php:1287
+msgid "China"
+msgstr ""
+
+#: ../includes/class-helper.php:1288
+msgid "Christmas Island"
+msgstr ""
+
+#: ../includes/class-helper.php:1289
+msgid "Cocos [Keeling] Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1290
+msgid "Colombia"
+msgstr ""
+
+#: ../includes/class-helper.php:1291
+msgid "Comoros"
+msgstr ""
+
+#: ../includes/class-helper.php:1292
+msgid "Congo - Brazzaville"
+msgstr ""
+
+#: ../includes/class-helper.php:1293
+msgid "Congo - Kinshasa"
+msgstr ""
+
+#: ../includes/class-helper.php:1294
+msgid "Cook Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1295
+msgid "Costa Rica"
+msgstr ""
+
+#: ../includes/class-helper.php:1296
+msgid "Côte d’Ivoire"
+msgstr ""
+
+#: ../includes/class-helper.php:1297
+msgid "Croatia"
+msgstr ""
+
+#: ../includes/class-helper.php:1298
+msgid "Cuba"
+msgstr ""
+
+#: ../includes/class-helper.php:1299
+msgid "Curaco"
+msgstr ""
+
+#: ../includes/class-helper.php:1300
+msgid "Cyprus"
+msgstr ""
+
+#: ../includes/class-helper.php:1301
+msgid "Czechia"
+msgstr ""
+
+#: ../includes/class-helper.php:1302
+msgid "Denmark"
+msgstr ""
+
+#: ../includes/class-helper.php:1303
+msgid "Djibouti"
+msgstr ""
+
+#: ../includes/class-helper.php:1304
+msgid "Dominica"
+msgstr ""
+
+#: ../includes/class-helper.php:1305
+msgid "Dominican Republic"
+msgstr ""
+
+#: ../includes/class-helper.php:1306
+msgid "Ecuador"
+msgstr ""
+
+#: ../includes/class-helper.php:1307
+msgid "Egypt"
+msgstr ""
+
+#: ../includes/class-helper.php:1308
+msgid "El Salvador"
+msgstr ""
+
+#: ../includes/class-helper.php:1309
+msgid "Equatorial Guinea"
+msgstr ""
+
+#: ../includes/class-helper.php:1310
+msgid "Eritrea"
+msgstr ""
+
+#: ../includes/class-helper.php:1311
+msgid "Estonia"
+msgstr ""
+
+#: ../includes/class-helper.php:1312
+msgid "Eswatini"
+msgstr ""
+
+#: ../includes/class-helper.php:1313
+msgid "Ethiopia"
+msgstr ""
+
+#: ../includes/class-helper.php:1314
+msgid "Falkland Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1315
+msgid "Faroe Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1316
+msgid "Fiji"
+msgstr ""
+
+#: ../includes/class-helper.php:1317
+msgid "Finland"
+msgstr ""
+
+#: ../includes/class-helper.php:1318
+msgid "France"
+msgstr ""
+
+#: ../includes/class-helper.php:1319
+msgid "French Guiana"
+msgstr ""
+
+#: ../includes/class-helper.php:1320
+msgid "French Polynesia"
+msgstr ""
+
+#: ../includes/class-helper.php:1321
+msgid "French Southern Territories"
+msgstr ""
+
+#: ../includes/class-helper.php:1322
+msgid "Gabon"
+msgstr ""
+
+#: ../includes/class-helper.php:1323
+msgid "Gambia"
+msgstr ""
+
+#: ../includes/class-helper.php:1324
+msgid "Georgia"
+msgstr ""
+
+#: ../includes/class-helper.php:1325
+msgid "Germany"
+msgstr ""
+
+#: ../includes/class-helper.php:1326
+msgid "Ghana"
+msgstr ""
+
+#: ../includes/class-helper.php:1327
+msgid "Gibraltar"
+msgstr ""
+
+#: ../includes/class-helper.php:1328
+msgid "Greece"
+msgstr ""
+
+#: ../includes/class-helper.php:1329
+msgid "Greenland"
+msgstr ""
+
+#: ../includes/class-helper.php:1330
+msgid "Grenada"
+msgstr ""
+
+#: ../includes/class-helper.php:1331
+msgid "Guadeloupe"
+msgstr ""
+
+#: ../includes/class-helper.php:1332
+msgid "Guam"
+msgstr ""
+
+#: ../includes/class-helper.php:1333
+msgid "Guatemala"
+msgstr ""
+
+#: ../includes/class-helper.php:1334
+msgid "Guernsey"
+msgstr ""
+
+#: ../includes/class-helper.php:1335
+msgid "Guinea"
+msgstr ""
+
+#: ../includes/class-helper.php:1336
+msgid "Guinea-Bissau"
+msgstr ""
+
+#: ../includes/class-helper.php:1337
+msgid "Guyana"
+msgstr ""
+
+#: ../includes/class-helper.php:1338
+msgid "Haiti"
+msgstr ""
+
+#: ../includes/class-helper.php:1339
+msgid "Heard Island and McDonald Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1340
+msgid "Holy See (Vatican)"
+msgstr ""
+
+#: ../includes/class-helper.php:1341
+msgid "Honduras"
+msgstr ""
+
+#: ../includes/class-helper.php:1342
+msgid "Hong Kong SAR China"
+msgstr ""
+
+#: ../includes/class-helper.php:1343
+msgid "Hungary"
+msgstr ""
+
+#: ../includes/class-helper.php:1344
+msgid "Iceland"
+msgstr ""
+
+#: ../includes/class-helper.php:1345
+msgid "India"
+msgstr ""
+
+#: ../includes/class-helper.php:1346
+msgid "Indonesia"
+msgstr ""
+
+#: ../includes/class-helper.php:1347
+msgid "Iran"
+msgstr ""
+
+#: ../includes/class-helper.php:1348
+msgid "Iraq"
+msgstr ""
+
+#: ../includes/class-helper.php:1349
+msgid "Ireland"
+msgstr ""
+
+#: ../includes/class-helper.php:1350
+msgid "Isle of Man"
+msgstr ""
+
+#: ../includes/class-helper.php:1351
+msgid "Israel"
+msgstr ""
+
+#: ../includes/class-helper.php:1352
+msgid "Italy"
+msgstr ""
+
+#: ../includes/class-helper.php:1353
+msgid "Jamaica"
+msgstr ""
+
+#: ../includes/class-helper.php:1354
+msgid "Japan"
+msgstr ""
+
+#: ../includes/class-helper.php:1355
+msgid "Jersey"
+msgstr ""
+
+#: ../includes/class-helper.php:1356
+msgid "Jordan"
+msgstr ""
+
+#: ../includes/class-helper.php:1357
+msgid "Kazakhstan"
+msgstr ""
+
+#: ../includes/class-helper.php:1358
+msgid "Kenya"
+msgstr ""
+
+#: ../includes/class-helper.php:1359
+msgid "Kiribati"
+msgstr ""
+
+#: ../includes/class-helper.php:1360
+msgid "North Korea"
+msgstr ""
+
+#: ../includes/class-helper.php:1361
+msgid "South Korea"
+msgstr ""
+
+#: ../includes/class-helper.php:1362
+msgid "Kuwait"
+msgstr ""
+
+#: ../includes/class-helper.php:1363
+msgid "Kyrgyzstan"
+msgstr ""
+
+#: ../includes/class-helper.php:1364
+msgid "Laos"
+msgstr ""
+
+#: ../includes/class-helper.php:1365
+msgid "Latvia"
+msgstr ""
+
+#: ../includes/class-helper.php:1366
+msgid "Lebanon"
+msgstr ""
+
+#: ../includes/class-helper.php:1367
+msgid "Lesotho"
+msgstr ""
+
+#: ../includes/class-helper.php:1368
+msgid "Liberia"
+msgstr ""
+
+#: ../includes/class-helper.php:1369
+msgid "Libya"
+msgstr ""
+
+#: ../includes/class-helper.php:1370
+msgid "Liechtenstein"
+msgstr ""
+
+#: ../includes/class-helper.php:1371
+msgid "Lithuania"
+msgstr ""
+
+#: ../includes/class-helper.php:1372
+msgid "Luxembourg"
+msgstr ""
+
+#: ../includes/class-helper.php:1373
+msgid "Macau SAR China"
+msgstr ""
+
+#: ../includes/class-helper.php:1374
+msgid "Madagascar"
+msgstr ""
+
+#: ../includes/class-helper.php:1375
+msgid "Malawi"
+msgstr ""
+
+#: ../includes/class-helper.php:1376
+msgid "Malaysia"
+msgstr ""
+
+#: ../includes/class-helper.php:1377
+msgid "Maldives"
+msgstr ""
+
+#: ../includes/class-helper.php:1378
+msgid "Mali"
+msgstr ""
+
+#: ../includes/class-helper.php:1379
+msgid "Malta"
+msgstr ""
+
+#: ../includes/class-helper.php:1380
+msgid "Marshall Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1381
+msgid "Martinique"
+msgstr ""
+
+#: ../includes/class-helper.php:1382
+msgid "Mauritania"
+msgstr ""
+
+#: ../includes/class-helper.php:1383
+msgid "Mauritius"
+msgstr ""
+
+#: ../includes/class-helper.php:1384
+msgid "Mayotte"
+msgstr ""
+
+#: ../includes/class-helper.php:1385
+msgid "Mexico"
+msgstr ""
+
+#: ../includes/class-helper.php:1386
+msgid "Micronesia"
+msgstr ""
+
+#: ../includes/class-helper.php:1387
+msgid "Moldova"
+msgstr ""
+
+#: ../includes/class-helper.php:1388
+msgid "Monaco"
+msgstr ""
+
+#: ../includes/class-helper.php:1389
+msgid "Mongolia"
+msgstr ""
+
+#: ../includes/class-helper.php:1390
+msgid "Montenegro"
+msgstr ""
+
+#: ../includes/class-helper.php:1391
+msgid "Montserrat"
+msgstr ""
+
+#: ../includes/class-helper.php:1392
+msgid "Morocco"
+msgstr ""
+
+#: ../includes/class-helper.php:1393
+msgid "Mozambique"
+msgstr ""
+
+#: ../includes/class-helper.php:1394
+msgid "Myanmar [Burma]"
+msgstr ""
+
+#: ../includes/class-helper.php:1395
+msgid "Namibia"
+msgstr ""
+
+#: ../includes/class-helper.php:1396
+msgid "Nauru"
+msgstr ""
+
+#: ../includes/class-helper.php:1397
+msgid "Nepal"
+msgstr ""
+
+#: ../includes/class-helper.php:1398
+msgid "Netherlands"
+msgstr ""
+
+#: ../includes/class-helper.php:1399
+msgid "New Caledonia"
+msgstr ""
+
+#: ../includes/class-helper.php:1400
+msgid "New Zealand"
+msgstr ""
+
+#: ../includes/class-helper.php:1401
+msgid "Nicaragua"
+msgstr ""
+
+#: ../includes/class-helper.php:1402
+msgid "Niger"
+msgstr ""
+
+#: ../includes/class-helper.php:1403
+msgid "Nigeria"
+msgstr ""
+
+#: ../includes/class-helper.php:1404
+msgid "Niue"
+msgstr ""
+
+#: ../includes/class-helper.php:1405
+msgid "Norfolk Island"
+msgstr ""
+
+#: ../includes/class-helper.php:1406
+msgid "North Macedonia"
+msgstr ""
+
+#: ../includes/class-helper.php:1407
+msgid "Northern Mariana Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1408
+msgid "Norway"
+msgstr ""
+
+#: ../includes/class-helper.php:1409
+msgid "Oman"
+msgstr ""
+
+#: ../includes/class-helper.php:1410
+msgid "Pakistan"
+msgstr ""
+
+#: ../includes/class-helper.php:1411
+msgid "Palau"
+msgstr ""
+
+#: ../includes/class-helper.php:1412
+msgid "Palestinian Territories"
+msgstr ""
+
+#: ../includes/class-helper.php:1413
+msgid "Panama"
+msgstr ""
+
+#: ../includes/class-helper.php:1414
+msgid "Papua New Guinea"
+msgstr ""
+
+#: ../includes/class-helper.php:1415
+msgid "Paraguay"
+msgstr ""
+
+#: ../includes/class-helper.php:1416
+msgid "Peru"
+msgstr ""
+
+#: ../includes/class-helper.php:1417
+msgid "Philippines"
+msgstr ""
+
+#: ../includes/class-helper.php:1418
+msgid "Pitcairn Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1419
+msgid "Poland"
+msgstr ""
+
+#: ../includes/class-helper.php:1420
+msgid "Portugal"
+msgstr ""
+
+#: ../includes/class-helper.php:1421
+msgid "Puerto Rico"
+msgstr ""
+
+#: ../includes/class-helper.php:1422
+msgid "Qatar"
+msgstr ""
+
+#: ../includes/class-helper.php:1423
+msgid "Reunion"
+msgstr ""
+
+#: ../includes/class-helper.php:1424
+msgid "Romania"
+msgstr ""
+
+#: ../includes/class-helper.php:1425
+msgid "Russia"
+msgstr ""
+
+#: ../includes/class-helper.php:1426
+msgid "Rwanda"
+msgstr ""
+
+#: ../includes/class-helper.php:1427
+msgid "Saint Barthélemy"
+msgstr ""
+
+#: ../includes/class-helper.php:1428
+msgid "Saint Helena"
+msgstr ""
+
+#: ../includes/class-helper.php:1429
+msgid "Saint Kitts and Nevis"
+msgstr ""
+
+#: ../includes/class-helper.php:1430
+msgid "Saint Lucia"
+msgstr ""
+
+#: ../includes/class-helper.php:1431
+msgid "Saint Martin"
+msgstr ""
+
+#: ../includes/class-helper.php:1432
+msgid "Saint Pierre and Miquelon"
+msgstr ""
+
+#: ../includes/class-helper.php:1433
+msgid "Saint Vincent and the Grenadines"
+msgstr ""
+
+#: ../includes/class-helper.php:1434
+msgid "Samoa"
+msgstr ""
+
+#: ../includes/class-helper.php:1435
+msgid "San Marino"
+msgstr ""
+
+#: ../includes/class-helper.php:1436
+msgid "Sao Tome and Principe"
+msgstr ""
+
+#: ../includes/class-helper.php:1437
+msgid "Saudi Arabia"
+msgstr ""
+
+#: ../includes/class-helper.php:1438
+msgid "Senegal"
+msgstr ""
+
+#: ../includes/class-helper.php:1439
+msgid "Serbia"
+msgstr ""
+
+#: ../includes/class-helper.php:1440
+msgid "Seychelles"
+msgstr ""
+
+#: ../includes/class-helper.php:1441
+msgid "Sierra Leone"
+msgstr ""
+
+#: ../includes/class-helper.php:1442
+msgid "Singapore"
+msgstr ""
+
+#: ../includes/class-helper.php:1443
+msgid "Sint Maarten"
+msgstr ""
+
+#: ../includes/class-helper.php:1444
+msgid "Slovakia"
+msgstr ""
+
+#: ../includes/class-helper.php:1445
+msgid "Slovenia"
+msgstr ""
+
+#: ../includes/class-helper.php:1446
+msgid "Solomon Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1447
+msgid "Somalia"
+msgstr ""
+
+#: ../includes/class-helper.php:1448
+msgid "South Africa"
+msgstr ""
+
+#: ../includes/class-helper.php:1449
+msgid "South Sudan"
+msgstr ""
+
+#: ../includes/class-helper.php:1450
+msgid "Spain"
+msgstr ""
+
+#: ../includes/class-helper.php:1451
+msgid "Sri Lanka"
+msgstr ""
+
+#: ../includes/class-helper.php:1452
+msgid "Sudan"
+msgstr ""
+
+#: ../includes/class-helper.php:1453
+msgid "Suriname"
+msgstr ""
+
+#: ../includes/class-helper.php:1454
+msgid "Svalbard and Jan Mayen"
+msgstr ""
+
+#: ../includes/class-helper.php:1455
+msgid "Sweden"
+msgstr ""
+
+#: ../includes/class-helper.php:1456
+msgid "Switzerland"
+msgstr ""
+
+#: ../includes/class-helper.php:1457
+msgid "Syria"
+msgstr ""
+
+#: ../includes/class-helper.php:1458
+msgid "Taiwan"
+msgstr ""
+
+#: ../includes/class-helper.php:1459
+msgid "Tajikistan"
+msgstr ""
+
+#: ../includes/class-helper.php:1460
+msgid "Tanzania"
+msgstr ""
+
+#: ../includes/class-helper.php:1461
+msgid "Thailand"
+msgstr ""
+
+#: ../includes/class-helper.php:1462
+msgid "Timor-Leste"
+msgstr ""
+
+#: ../includes/class-helper.php:1463
+msgid "Togo"
+msgstr ""
+
+#: ../includes/class-helper.php:1464
+msgid "Tokelau"
+msgstr ""
+
+#: ../includes/class-helper.php:1465
+msgid "Tonga"
+msgstr ""
+
+#: ../includes/class-helper.php:1466
+msgid "Trinidad and Tobago"
+msgstr ""
+
+#: ../includes/class-helper.php:1467
+msgid "Tunisia"
+msgstr ""
+
+#: ../includes/class-helper.php:1468
+msgid "Turkey"
+msgstr ""
+
+#: ../includes/class-helper.php:1469
+msgid "Turkmenistan"
+msgstr ""
+
+#: ../includes/class-helper.php:1470
+msgid "Turks and Caicos Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1471
+msgid "Tuvalu"
+msgstr ""
+
+#: ../includes/class-helper.php:1472
+msgid "Uganda"
+msgstr ""
+
+#: ../includes/class-helper.php:1473
+msgid "Ukraine"
+msgstr ""
+
+#: ../includes/class-helper.php:1474
+msgid "United Arab Emirates"
+msgstr ""
+
+#: ../includes/class-helper.php:1475
+msgid "United Kingdom"
+msgstr ""
+
+#: ../includes/class-helper.php:1476
+msgid "United States"
+msgstr ""
+
+#: ../includes/class-helper.php:1477
+msgid "US Minor Outlying Islands"
+msgstr ""
+
+#: ../includes/class-helper.php:1478
+msgid "Uruguay"
+msgstr ""
+
+#: ../includes/class-helper.php:1479
+msgid "Uzbekistan"
+msgstr ""
+
+#: ../includes/class-helper.php:1480
+msgid "Vanuatu"
+msgstr ""
+
+#: ../includes/class-helper.php:1481
+msgid "Venezuela"
+msgstr ""
+
+#: ../includes/class-helper.php:1482
+msgid "Vietnam"
+msgstr ""
+
+#: ../includes/class-helper.php:1483
+msgid "Virgin Islands (US)"
+msgstr ""
+
+#: ../includes/class-helper.php:1484
+msgid "Wallis and Futuna"
+msgstr ""
+
+#: ../includes/class-helper.php:1485
+msgid "Western Sahara"
+msgstr ""
+
+#: ../includes/class-helper.php:1486
+msgid "Yemen"
+msgstr ""
+
+#: ../includes/class-helper.php:1487
+msgid "Zambia"
+msgstr ""
+
+#: ../includes/class-helper.php:1488
+msgid "Zimbabwe"
+msgstr ""
+
+#: ../includes/class-helper.php:1518
+msgctxt "Person name suffix"
+msgid "jr"
+msgstr ""
+
+#: ../includes/class-helper.php:1519
+msgctxt "Person name suffix"
+msgid "sr"
+msgstr ""
+
+#: ../includes/class-helper.php:1520
+msgctxt "Person name suffix"
+msgid "ii"
+msgstr ""
+
+#: ../includes/class-helper.php:1521
+msgctxt "Person name suffix"
+msgid "iii"
+msgstr ""
+
+#: ../includes/class-helper.php:1522
+msgctxt "Person name suffix"
+msgid "iv"
+msgstr ""
+
+#: ../includes/class-helper.php:1523
+msgctxt "Person name suffix"
+msgid "v"
+msgstr ""
+
+#: ../includes/class-helper.php:1524
+msgctxt "Person name suffix"
+msgid "vi"
+msgstr ""
+
+#: ../includes/class-helper.php:1525
+msgctxt "Person name suffix"
+msgid "vii"
+msgstr ""
+
+#: ../includes/class-helper.php:1526
+msgctxt "Person name suffix"
+msgid "1st"
+msgstr ""
+
+#: ../includes/class-helper.php:1527
+msgctxt "Person name suffix"
+msgid "2nd"
+msgstr ""
+
+#: ../includes/class-helper.php:1528
+msgctxt "Person name suffix"
+msgid "3rd"
+msgstr ""
+
+#: ../includes/class-helper.php:1529
+msgctxt "Person name suffix"
+msgid "4th"
+msgstr ""
+
+#: ../includes/class-helper.php:1530
+msgctxt "Person name suffix"
+msgid "5th"
+msgstr ""
+
+#: ../includes/class-helper.php:1531
+msgctxt "Person name suffix"
+msgid "6th"
+msgstr ""
+
+#: ../includes/class-helper.php:1532
+msgctxt "Person name suffix"
+msgid "7th"
+msgstr ""
+
+#: ../includes/class-helper.php:1568
+msgctxt "word to finalize a list of allowed file types, ie: \"docx, and pdf\""
+msgid "and"
+msgstr ""
+
+#: ../includes/class-honeypot.php:64
+msgid "People looking for jobs should not put anything here."
+msgstr ""
+
+#: ../includes/class-honeypot.php:84
+msgid "Matador detected a user filling out the anti-spam fields and rejected the application."
+msgstr ""
+
+#: ../includes/class-honeypot.php:86
+msgid "There was an error. Contact the site administrator."
+msgstr ""
+
+#: ../includes/class-job-listing.php:194
+msgid "A user or agent requested a job page via an external id, which was not found, while a sync was running. Maximum number of loops allowed."
+msgstr ""
+
+#: ../includes/class-job-listing.php:189
+msgid "A user or agent requested a job page via an external id, which was not found, while a sync was running. Will hold request and redirect back."
+msgstr ""
+
+#: ../includes/class-job-listing.php:200
+msgid "A user or agent requested a job page via an external id, which was not found, and we will run a sync to find the role."
+msgstr ""
+
+#: ../includes/class-job-listing.php:216
+msgid "A user or agent requested a job page via an external id, which was not found, and sync failed."
+msgstr ""
+
+#: ../includes/class-job-listing.php:232
+msgid "A user or agent requested a job page via an external id, which was not found, but sync located."
+msgstr ""
+
+#: ../includes/class-job-listing.php:314
+msgctxt "Jobs Post Type General Name"
+msgid "Job Listings"
+msgstr ""
+
+#: ../includes/class-job-listing.php:315
+msgctxt "Jobs Post Type Singular Name"
+msgid "Job Listing"
+msgstr ""
+
+#: ../includes/class-job-listing.php:317
+msgid "Add New Job"
+msgstr ""
+
+#: ../includes/class-job-listing.php:318
+msgid "Edit Job"
+msgstr ""
+
+#: ../includes/class-job-listing.php:319
+msgid "New Job"
+msgstr ""
+
+#: ../includes/class-job-listing.php:320
+msgid "View Job"
+msgstr ""
+
+#: ../includes/class-job-listing.php:321, ../includes/class-template-support.php:1387, ../templates/parts/jobs-search-field-keyword.php:71
+msgid "Search Jobs"
+msgstr ""
+
+#: ../includes/class-job-listing.php:322
+msgid "No jobs found"
+msgstr ""
+
+#: ../includes/class-job-listing.php:323
+msgid "No jobs found in Trash"
+msgstr ""
+
+#: ../includes/class-job-listing.php:325
+msgid "Job Listings"
+msgstr ""
+
+#: ../includes/class-job-listing.php:326, ../templates/admin/matador-credits.php:28
+msgid "Matador Jobs"
+msgstr ""
+
+#: ../includes/class-job-listing.php:354
+msgid "Jobs Listings for the Matador Jobs Board."
+msgstr ""
+
+#: ../includes/class-job-listing.php:492, ../includes/class-job-listing.php:495
+msgid "Job updated. Job listings should be updated on Bullhorn ATS. Your update will be overwritten on the next sync."
+msgstr ""
+
+#: ../includes/class-job-listing.php:493
+msgid "Custom field updated. Job listings should be updated on Bullhorn ATS. Your update will be overwritten on the next sync."
+msgstr ""
+
+#: ../includes/class-job-listing.php:494
+msgid "Custom field deleted. Job listings should be updated on Bullhorn ATS. Your update will be overwritten on the next sync."
+msgstr ""
+
+#. translators: %s: date and time of the revision
+#: ../includes/class-job-listing.php:497
+msgid "Job restored to revision from %s. Job listings should be updated on Bullhorn ATS. Your update will be overwritten on the next sync."
+msgstr ""
+
+#: ../includes/class-job-listing.php:498
+msgid "Job published. Job listings should be added only on the Bullhorn ATS. Your update will be removed on the next sync."
+msgstr ""
+
+#: ../includes/class-job-listing.php:499
+msgid "Job saved. Job listings should be added only on Bullhorn ATS. Your update will be overwritten on the next sync."
+msgstr ""
+
+#: ../includes/class-job-listing.php:500
+msgid "Job submitted. Job listings should be updated on Bullhorn ATS. Your update will be overwritten on the next sync."
+msgstr ""
+
+#. translators: placeholder for date.
+#: ../includes/class-job-listing.php:503
+msgid "Job scheduled for: <strong>%1$s</strong>."
+msgstr ""
+
+#. translators: Publish box date format, see http://php.net/date
+#: ../includes/class-job-listing.php:505
+msgid "M j, Y @ G:i"
+msgstr ""
+
+#: ../includes/class-job-listing.php:507
+msgid "Job draft updated. Job listings should be updated on Bullhorn ATS. Your update will be overwritten on the next sync."
+msgstr ""
+
+#: ../includes/class-job-listing.php:511
+msgid "View job"
+msgstr ""
+
+#: ../includes/class-job-listing.php:516
+msgid "Preview job"
+msgstr ""
+
+#: ../includes/class-job-listing.php:543
+msgid "Jobs Post Type Warning"
+msgstr ""
+
+#: ../includes/class-job-listing.php:544
+msgid "You should not add jobs to the Bullpen Jobs Board. Jobs are meant to be imported from your ATS and should be added/removed/edited there.  Jobs added via the WordPress interface will automatically be removed on the next sync."
+msgstr ""
+
+#: ../includes/class-job-listing.php:753
+msgid "Date Published (newest first)"
+msgstr ""
+
+#: ../includes/class-job-listing.php:758
+msgid "Closing Date (newest first)"
+msgstr ""
+
+#: ../includes/class-job-listing.php:764
+msgid "Job Title (a-z)"
+msgstr ""
+
+#: ../includes/class-job-listing.php:769
+msgid "Source ID (ascending)"
+msgstr ""
+
+#: ../includes/class-job-listing.php:775
+msgid "Random"
+msgstr ""
+
+#: ../includes/class-job-listing.php:795
+msgid "Salary (highest first)"
+msgstr ""
+
+#: ../includes/class-job-listing.php:905
+msgid "Bullhorn ID"
+msgstr ""
+
+#: ../includes/class-job-listing.php:998
+msgid "Edit the Job in Bullhorn"
+msgstr ""
+
+#: ../includes/class-job-listing.php:1007
+msgid "Sync this Job"
+msgstr ""
+
+#: ../includes/class-job-listing.php:1037
+msgid "Sync Jobs Now"
+msgstr ""
+
+#: ../includes/class-job-listing.php:1278, ../includes/class-job-taxonomies.php:457
+msgid "This feed is unavailable."
+msgstr ""
+
+#: ../includes/class-job-listing.php:1276
+msgid "This feed is disabled by Matador Jobs for Job Listing posts."
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:54
+msgctxt "Job Category Singular Name."
+msgid "category"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:55
+msgctxt "Job Category Plural Name."
+msgid "categories"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:71
+msgctxt "Job Location Singular Name."
+msgid "location"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:72
+msgctxt "Job Location Plural Name."
+msgid "locations"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:81
+msgctxt "Job Type Singular Name."
+msgid "type"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:82
+msgctxt "Job Type Plural Name."
+msgid "types"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Plural)
+#: ../includes/class-job-taxonomies.php:273
+msgctxt "Uppercased Taxonomy Name Plural, eg: \"Job Categories\""
+msgid "Job %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Singular)
+#: ../includes/class-job-taxonomies.php:275
+msgctxt "Uppercased Taxonomy Name Singular, eg: \"Job Category\""
+msgid "Job %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Plural)
+#: ../includes/class-job-taxonomies.php:277
+msgid "Job %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Plural)
+#: ../includes/class-job-taxonomies.php:279
+msgid "All %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Singular)
+#: ../includes/class-job-taxonomies.php:281
+msgid "Edit Job %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Singular)
+#: ../includes/class-job-taxonomies.php:283
+msgid "View Job %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Singular)
+#: ../includes/class-job-taxonomies.php:285
+msgid "Update Job %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Singular)
+#: ../includes/class-job-taxonomies.php:287
+msgid "Add New %1$s"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Singular)
+#: ../includes/class-job-taxonomies.php:289
+msgid "New %1$s Name"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:290
+msgid "Separate each with commas"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:291
+msgid "Add or Remove"
+msgstr ""
+
+#. translators: Placeholder for Taxonomy Name (Plural)
+#: ../includes/class-job-taxonomies.php:293
+msgid "Choose from the most common %1$s"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:294
+msgid "Popular"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:295, ../templates/parts/jobs-search-field-submit.php:47
+msgid "Search"
+msgstr ""
+
+#. translators: Placeholder for Uppercased Taxonomy Name (Plural)
+#: ../includes/class-job-taxonomies.php:297
+msgid "No %1$s Found"
+msgstr ""
+
+#: ../includes/class-job-taxonomies.php:455
+msgid "This feed is disabled by Matador Jobs for Job Taxonomy archives."
+msgstr ""
+
+#. translators: Placeholder for name of Taxonomy (already translated)
+#: ../includes/class-job-taxonomies.php:546
+msgid "Recount %s"
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:162
+msgid "The \"Matador Next Scheduled Event\" was not set. If you see this log message regularly, contact Matador support."
+msgstr ""
+
+#. translators: Placeholder is for the unexpected method name
+#: ../includes/class-scheduled-events.php:240
+msgid "Invalid method (%s) called on jobs_sync()"
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:237
+msgid "Automatic Sync Starting"
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:235
+msgid "Manual Sync Starting"
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:260
+msgid "Bullhorn Automatic Jobs Sync failed. See log for details."
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:384
+msgid "Manual Application Sync Start"
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:305
+msgid "Batch Application Sync Start"
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:380
+msgid "No applications found to sync"
+msgstr ""
+
+#. translators: placeholder is the wpid of the post type "application" to be synced
+#: ../includes/class-scheduled-events.php:388
+msgid "Syncing local application with ID %s"
+msgstr ""
+
+#: ../includes/class-scheduled-events.php:413
+msgid "Every Ten Minutes (for Matador Jobs)"
+msgstr ""
+
+#: ../includes/class-scripts.php:177
+msgid "This field is required."
+msgstr ""
+
+#: ../includes/class-scripts.php:178
+msgid "Please fix this field."
+msgstr ""
+
+#: ../includes/class-scripts.php:179
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: ../includes/class-scripts.php:180
+msgid "Please enter a valid URL."
+msgstr ""
+
+#: ../includes/class-scripts.php:181
+msgid "Please enter a valid date."
+msgstr ""
+
+#: ../includes/class-scripts.php:182
+msgid "Please enter a valid date (ISO)."
+msgstr ""
+
+#: ../includes/class-scripts.php:183
+msgid "Please enter a valid number."
+msgstr ""
+
+#: ../includes/class-scripts.php:184
+msgid "Please enter only digits."
+msgstr ""
+
+#: ../includes/class-scripts.php:185
+msgid "Please enter the same value again."
+msgstr ""
+
+#. translators: {0} is a javascript number placeholder
+#: ../includes/class-scripts.php:187
+msgid "Please enter no more than {0} characters."
+msgstr ""
+
+#. translators: {0} is a javascript number placeholder
+#: ../includes/class-scripts.php:189
+msgid "Please enter at least {0} characters."
+msgstr ""
+
+#. translators: {0} and {1} are javascript number placeholders
+#: ../includes/class-scripts.php:191
+msgid "Please enter a value between {0} and {1} characters long."
+msgstr ""
+
+#. translators: {0} and {1} are javascript number placeholders
+#: ../includes/class-scripts.php:193
+msgid "Please enter a value between {0} and {1}."
+msgstr ""
+
+#. translators: {0} is a javascript number placeholder
+#: ../includes/class-scripts.php:195
+msgid "Please enter a value less than or equal to {0}."
+msgstr ""
+
+#. translators: {0} is a javascript number placeholder
+#: ../includes/class-scripts.php:197
+msgid "Please enter a value greater than or equal to {0}."
+msgstr ""
+
+#. translators: {0} is a javascript number placeholder
+#: ../includes/class-scripts.php:199
+msgid "Please submit files smaller than {0} megabytes."
+msgstr ""
+
+#: ../includes/class-scripts.php:200
+msgid "Please submit a file with a file extension from the list."
+msgstr ""
+
+#: ../includes/class-scripts.php:201
+msgid "Please mark the reCAPTCHA checkbox."
+msgstr ""
+
+#: ../includes/class-shortcodes.php:108
+msgid "You cannot use the [matador_job_field] shortcode without a \"name\" argument."
+msgstr ""
+
+#: ../includes/class-shortcodes.php:165, ../includes/class-shortcodes.php:294, ../includes/admin/class-settings-fields.php:592
+msgid "Job Title"
+msgstr ""
+
+#: ../includes/class-shortcodes.php:433
+msgid "You cannot use the [matador_categories] shortcode because the Category taxonomy is not available."
+msgstr ""
+
+#: ../includes/class-shortcodes.php:454
+msgid "You cannot use the [matador_locations] shortcode because the Location taxonomy is not available."
+msgstr ""
+
+#: ../includes/class-shortcodes.php:479
+msgid "You cannot use the [matador_types] shortcode because the Type taxonomy is not available."
+msgstr ""
+
+#: ../includes/class-shortcodes.php:529
+msgid "You cannot use the [matador_application] shortcode if you've disabled Application Processing."
+msgstr ""
+
+#: ../includes/class-template-support.php:76
+msgid "start output"
+msgstr ""
+
+#: ../includes/class-template-support.php:467
+msgctxt "A job posted very recently, in the last hour or less"
+msgid "Just now"
+msgstr ""
+
+#: ../includes/class-template-support.php:463
+msgctxt "Age in days, 1 day, relative term"
+msgid "Yesterday"
+msgstr ""
+
+#: ../includes/class-template-support.php:529
+msgid "Template_Support::the_job_meta() does not support outputting serialized data unless it has a \"name\" property."
+msgstr ""
+
+#: ../includes/class-template-support.php:670
+msgctxt "Label for Location in Job Info block"
+msgid "Location:"
+msgstr ""
+
+#: ../includes/class-template-support.php:671
+msgctxt "Label for Remote Job in Job Info block"
+msgid "Remote:"
+msgstr ""
+
+#: ../includes/class-template-support.php:672
+msgctxt "Label for employmentType in Job Info block"
+msgid "Type:"
+msgstr ""
+
+#: ../includes/class-template-support.php:673
+msgctxt "Label for Job ID in Job Info block. Often followed immediately by the number prepended by an octothorpe/number sign. e.g.: Job #12345"
+msgid "Job"
+msgstr ""
+
+#: ../includes/class-template-support.php:687
+msgctxt "Label for salary string in job info block"
+msgid "Salary"
+msgstr ""
+
+#: ../includes/class-template-support.php:890
+msgid "The matador_{get}_the_general_application_url() functions will produce no output until you've set the General Application page in settings."
+msgstr ""
+
+#: ../includes/class-template-support.php:918
+msgid "Functions referencing the General Application will produce no output until you've set the General Application page in settings."
+msgstr ""
+
+#: ../includes/class-template-support.php:997
+msgid "View Jobs"
+msgstr ""
+
+#: ../includes/class-template-support.php:1006, ../includes/class-template-support.php:1016, ../includes/class-template-support.php:977
+msgid "Apply Now"
+msgstr ""
+
+#: ../includes/class-template-support.php:1007, ../includes/admin/class-settings-fields.php:513
+msgid "More Info"
+msgstr ""
+
+#: ../includes/class-template-support.php:958
+msgid "More Jobs"
+msgstr ""
+
+#: ../includes/class-template-support.php:967
+msgid "More About this Job"
+msgstr ""
+
+#: ../includes/class-template-support.php:968, ../includes/class-template-support.php:978, ../includes/class-template-support.php:987
+msgid "See All Jobs"
+msgstr ""
+
+#: ../includes/class-template-support.php:1706
+msgid "Title"
+msgstr ""
+
+#: ../includes/class-template-support.php:1718
+msgid "Description"
+msgstr ""
+
+#: ../includes/class-template-support.php:1719
+msgid "Job Info"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:155
+msgid "Welcome to Matador Jobs!"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:155
+msgid "To get started, connect your site to Bullhorn!"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:159, ../src/Core/Monitor.php:234
+msgid "Open Bullhorn Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:171
+msgid "Matador is currently syncing jobs and applications. Reload your admin page for updates."
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:179
+msgid "Matador is currently syncing applications. Reload your application page for updates."
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:266, ../includes/admin/templates/bullhorn-connection-assistant-complete.php:168
+msgid "Your Matador Jobs job board URL on this site is not set in Bullhorn as your \"Career Portal\" URL. If this site operates as your primary job board, this will impact the performance of other Bullhorn integrations."
+msgstr ""
+
+#. translators: placeholder is a URL.
+#: ../includes/admin/class-admin-notices.php:268
+msgid "If this site is your primary job board, your careerPortalDomainRoot should be %s."
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:269, ../includes/admin/templates/bullhorn-connection-assistant-complete.php:171
+msgid "See our help documentation site for more information."
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:274, ../includes/admin/templates/bullhorn-connection-assistant-complete.php:176
+msgid "Retest"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:278
+msgid "Remind Me Tomorrow"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:282
+msgid "Help Doc Article"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:290
+msgid "After nearly two years of development, Matador Jobs 4.0.0 is coming very, very soon. We made a page on our site to show you what is coming! Also, we are accepting volunteers to help us finish testing!"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:294
+msgid "Learn About 4.0.0"
+msgstr ""
+
+#: ../includes/admin/class-admin-notices.php:298
+msgid "Test 4.0.0"
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:121, ../includes/admin/class-admin-tasks.php:149
+msgid "An admin initiated a manual sync, but it was ignored as another sync is currently running."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:122
+msgid "Cannot start a new manual sync while a sync is currently running."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:109
+msgid "An admin initiated a manual sync."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:157
+msgid "An admin initiated a manual sync for local applications."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:154
+msgid "An admin initiated a manual sync for local application %s"
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:150
+msgid "Cannot start a new batch application sync while a sync is currently running."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:196
+msgid "An admin initiated a delete all routine for synced local applications."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:287
+msgid "To attempt a login, you must have an authorized site."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:284, ../includes/bullhorn/class-bullhorn-connection.php:90
+msgid "Login into Bullhorn failed see log for more info."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:350, ../includes/admin/class-settings-validators.php:103, ../includes/admin/templates/form-fields/field-bullhorn-client.php:63
+msgid "Your Bullhorn Client ID is invalid. Double check you entered it correctly, and if so, you may need to submit a support ticket to Bullhorn."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:368
+msgid "Matador Jobs Cron Check:"
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:453
+msgid "Matador Bullhorn careerPortalDomainRoot check skipped, detected a local development site."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:460
+msgid "Matador Bullhorn careerPortalDomainRoot check skipped, detected a staging or development site."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:478
+msgid "Matador Bullhorn careerPortalDomainRoot check failed, unknown error."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:487
+msgid "Matador Bullhorn careerPortalDomainRoot check failed, API error."
+msgstr ""
+
+#: ../includes/admin/class-admin-tasks.php:495
+msgid "Matador Bullhorn careerPortalDomainRoot check, match found. Will validate tomorrow."
+msgstr ""
+
+#: ../includes/admin/class-bullhorn-connection-assistant.php:79, ../includes/admin/class-bullhorn-connection-assistant.php:80
+msgctxt "Matador Bullhorn Connection Assistant Admin Page Title"
+msgid "Bullhorn Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/class-bullhorn-connection-assistant.php:125
+msgid "Bullhorn API Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/class-options.php:69
+msgctxt "Matador Settings Page Title"
+msgid "Settings"
+msgstr ""
+
+#: ../includes/admin/class-options.php:81
+msgctxt "Matador Settings Page Menu Label"
+msgid "Settings"
+msgstr ""
+
+#: ../includes/admin/class-options.php:176
+msgid "View/Change in wp-config.php"
+msgstr ""
+
+#: ../includes/admin/class-settings-actions.php:76
+msgid "A setting that affects rewrites was changed. Rewrites will be flushed on next admin load."
+msgstr ""
+
+#: ../includes/admin/class-settings-actions.php:124
+msgid "A setting that affects job content was changed. A full sync will will be conducted at the next scheduled time."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:89
+msgctxt "General Settings Tab Name"
+msgid "General"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:106
+msgctxt "Licensing Settings Section Name"
+msgid "Matador Jobs Pro License"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:109
+msgid "Matador License Key for Support and Updates"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:128
+msgctxt "Bullhorn API Settings Section Name."
+msgid "Bullhorn API Connection"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:135
+msgid "Bullhorn API Client ID"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:142
+msgid "Bullhorn API Client Secret Key"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:148
+msgid "Bullhorn API User ID"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:153
+msgid "Bullhorn API User Password"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:200
+msgid "Disable Career Portal URL Check"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:204
+msgid "Once per day, Matador will query Bullhorn to check if your site job board is listed as the Career Portal URL. Some sites will skip this check automatically when we detect common hints that explain it is a \"staging\" or \"development\" site. You may prevent this test and its warning messages by enabling this setting."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:215, ../includes/admin/class-settings-fields.php:846
+msgctxt "Email Settings Section Name"
+msgid "Email Settings"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:218
+msgid "Email Default From Name"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:228
+msgid "Email Default From Address"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:243
+msgctxt "General Settings Section Name"
+msgid "General Settings"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:246
+msgid "Matador Styles"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:250
+msgid "Matador Jobs comes with default styling to help it display nicely on your site. Turn these off when building customized sites."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:267
+msgctxt "Admin Notifications Section Name"
+msgid "Logging & Error Handling"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:270
+msgid "Matador Logging"
+msgstr ""
+
+#. translators: %1$s is the path to the folder with log information.
+#: ../includes/admin/class-settings-fields.php:272
+msgid "To help monitor the health of your site and its communications with Bullhorn, Matador can keep extensive logs. We recommend you keep at least 2 days of logs, though you can save up to 30 days of logs. Set to \"Off\" to disable logging."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:274, ../includes/admin/class-settings-fields.php:1112, ../includes/modules/class-google-indexing-module.php:200, ../includes/admin/templates/form-fields/field-toggle.php:65
+msgid "Off"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:275, ../includes/admin/class-settings-fields.php:1113
+msgid "1 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:276, ../includes/admin/class-settings-fields.php:1114
+msgid "2 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:277
+msgid "3 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:278
+msgid "4 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:279
+msgid "5 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:280
+msgid "6 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:281
+msgid "7 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:282
+msgid "8 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:283
+msgid "9 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:284
+msgid "10 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:285
+msgid "20 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:286
+msgid "30 Days"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:293
+msgid "Logging Level"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:294
+msgid "Set the logging level. Use \"Error\" or \"Critical\" for production sites, unless asked otherwise by Matador Support. Test and development sites may use lower reporting levels to ensure proper functionality."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:308
+msgid "Send Admin Email Alerts"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:309
+msgid "Send an administrator an email when Matador Jobs has a major error that requires user intervention."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:315
+msgid "Admin Email Address(es)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:316, ../includes/admin/class-settings-fields.php:881, ../includes/admin/class-settings-fields.php:888
+msgid "Separate each email with a comma. You may use the \"John Smith &lt;john@website.com&gt;\" format or just \"john@website.com\" format."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:316
+msgid "Emails may be filtered by email security protocols unless your site has email validation systems in place like DKIM. If you're not sure, use an email address from outside your domain (like at MSN, Yahoo, or Gmail)."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:335
+msgctxt "Jobs Listings Setting Tab Name"
+msgid "Job Listings"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:345
+msgctxt "Bullhorn Import Settings Section Name"
+msgid "Bullhorn Import"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:348
+msgid "Automatically Sync Jobs"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:349
+msgid "Set whether you want your site automatically check for job changes from Bullhorn in the background."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:355
+msgid "Published Status to Import"
+msgstr ""
+
+#. translators: The name of this needs to match the user's Bullhorn account setting.
+#: ../includes/admin/class-settings-fields.php:358
+msgid "\"Published -- Approved\" Jobs"
+msgstr ""
+
+#. translators: The name of this needs to match the user's Bullhorn account setting.
+#: ../includes/admin/class-settings-fields.php:360
+msgid "\"Published -- Submitted\" Jobs"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:361
+msgid "All Jobs (careful!)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:363
+msgid "Determines which level of \"publishing\" a job must have to be imported. It is recommended to use only \"Published -- Approved\", but you may set more general rules. Caution using \"All Jobs\", as this can potentially import jobs before they're done being created."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:369
+msgid "Job Date Field"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:370
+msgid "Choose the date field that will be used as the \"Published\" date for your job."
+msgstr ""
+
+#. translators: Placeholder keeps the key name for the API field.
+#: ../includes/admin/class-settings-fields.php:373
+msgid "Date Added (%s)"
+msgstr ""
+
+#. translators: Placeholder keeps the key name for the API field.
+#: ../includes/admin/class-settings-fields.php:375
+msgid "Date Last Updated (%s)"
+msgstr ""
+
+#. translators: Placeholder keeps the key name for the API field.
+#: ../includes/admin/class-settings-fields.php:377
+msgid "Date Last Published (%s)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:384
+msgid "Description Field"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:385
+msgid "Choose to display either the job's Description or the Public Description."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:387
+msgid "Description (Bullhorn Default)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:388
+msgid "Public Description"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:395
+msgid "Category Field"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:396
+msgid "Choose to categorize jobs by either the single \"Published Category\" set during Publishing or by the (one or many) \"Job Categories\" defined in the Job Order."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:398
+msgid "Job Categories (multiple)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:399
+msgid "Published Category (single)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:406
+msgid "Location Taxonomy Term"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:407
+msgid "Choose which part of a job address should be used for the location taxonomy. The location taxonomy is used for filtering and searching jobs."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:409
+msgid "City/Locality"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:419
+msgid "\"Remote\" Location Taxonomy Term"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:420
+msgid "Add the \"Remote\" Location Taxonomy Term to a job when job is \"Remote\"/\"Work From Home\"."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:426
+msgid "Show Job Info Header"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:428
+msgid "Turn on/off the Job Info header that shows before the job description."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:433
+msgid "Powered by Matador Jobs"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:435
+msgid "Spread the word! Tell others you are using Matador Jobs to showcase your jobs."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:447
+msgctxt "Salary Settings Section Name"
+msgid "Salary Options"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:450
+msgid "Display Salary/Pay Rate"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:452
+msgid "Display (and provide external sources, ie: Google for Jobs) information on Job Salary or Pay Rate. You may be obligated under local laws or regulations to present a Salary or Pay Rate amount or range. If this is confidential and you are permitted under law to hide them, turn this setting to \"off\". Jobs may rank higher in searches on external aggregators like Google for Jobs if a Salary or Pay Rate amount or range is provided."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:457
+msgid "Salary Range Low Field"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:474
+msgid "Select the Bullhorn field which will be used for the low value in a Salary or Pay Rate Range. If this value matches that of the high value setting, a single Salary/Pay Rate value will be presented."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:479
+msgid "Salary Range High Field"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:496
+msgid "Select the Bullhorn field which will be used for the high value in a Salary or Pay Rate Range. If this value matches that of the low value setting, a single Salary/Pay Rate value will be presented."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:502
+msgid "Salary Orderby Field"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:508
+msgid "Select the field which will be used for ordering jobs by salary."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:514
+msgid "See this help doc for more information."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:526
+msgctxt "Jobs Structured Data Settings Name"
+msgid "Jobs Structured Data Settings"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:529
+msgid "Add Structured Data"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:531
+msgid "Structured Data is the best search engine optimization for your jobs website. Structured Data is hidden code built by and added to your jobs pages by Matador. You will not see it, but the robots that index your site for search engines like Google for Jobs and Indeed will love it."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:536
+msgid "\"Hiring Company\" Data Source"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:538
+msgid "use Client Company info"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:539
+msgid "use Hiring Agency info"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:542
+msgid "Structured Data requires a \"Hiring Company\" Name and Website Address. When this is set to \"use Client Company info\", the Client Company Name and Website set in Bullhorn will be provided. When set to \"use Hiring Agency info\", the name of this website and its URL will be provided."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:554
+msgctxt "Jobs Sortings Settings Section Name"
+msgid "Jobs Sorting Options"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:557
+msgid "Sort Jobs By"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:559
+msgid "By Date (default)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:560
+msgid "By Name"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:561
+msgid "By Source ID"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:562
+msgid "Randomly"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:569
+msgid "Order Jobs"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:571
+msgid "Descending 9-1 (default)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:572
+msgid "Ascending 1-9"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:586
+msgctxt "URL Slugs Settings Section Name"
+msgid "Jobs Pages URL Options"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:589
+msgid "Job Single URL Slug"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:590
+msgid "Choose how Matador constructs the URL for the job. Note: spaces and invalid characters are ignored or changed into dashes, e.g.: \"My Job Title\" becomes \"my-job-title\"."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:593
+msgid "Job Title, Bullhorn Job ID"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:594
+msgid "Bullhorn Job ID, Job Title"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:601
+msgid "Job Board Location"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:602
+msgid "Choose the page where you put the [matador_jobs] shortcode, or elect to use the WordPress \"archive\" and use your theme defaults."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:604
+msgid "Use Archive"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:609
+msgid "Job Listings Slug"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:610
+msgid "This is both the URL slug for the all jobs page and the part of the URL in front of each jobs' slug. If you job is \"my-job-title\" at \"mysite.com/my-jobs/my-job-title\", this option customizes the \"my-jobs\" part."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:626
+msgctxt "Applications Settings Tab Name"
+msgid "Applications"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:636
+msgctxt "Applications General Settings Section Name"
+msgid "Applications General Settings"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:639
+msgid "Use Matador Application Processing"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:641
+msgid "Matador has built-in support for accepting and processing applications. Turn off to use your own solution."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:646
+msgid "Submit Applicants to Your ATS"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:647
+msgid "Matador can submit candidates to your ATS immediately as they apply, in a background task after they apply, or only when you manually trigger the sync. When set to \"Immediate\" processing, the applicant will wait for the communication with Bullhorn to complete, but can send more information back in the confirmation email. When set to \"Background\" processing, the user gets confirmation immediately, but with less information available to the confirmation email. The prefilter triggers an email to recruitor to approve/add/delete before the sync Manual processing requires a logged in admin user to trigger."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:649
+msgid "Submit Applications to your ATS in the Background (Faster)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:650
+msgid "Submit Applications to your ATS Immediately (Slower)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:651
+msgid "Screen Applications Prior to Submission to your ATS"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:652
+msgid "Manually Process Applications"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:659
+msgid "Application Method"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:660
+msgid "How would you like your visitors to access an application? You may add the application form to the bottom of the job description page, the plugin can generate an application page for you, or you can direct users to a custom WordPress page that you can use the [matador-application] or other plugin (link)."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:662
+msgid "Add Application Form to Job Detail"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:663
+msgid "Generate Application Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:664, ../includes/admin/class-settings-fields.php:690
+msgid "Link to Custom Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:671
+msgid "Custom Application Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:672
+msgid "Choose the custom WordPress page where application links should go to. Leaving this blank will cause the application links to go to your home page."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:673, ../includes/admin/class-settings-fields.php:680, ../includes/admin/class-settings-fields.php:699, ../includes/admin/class-settings-fields.php:813, ../includes/admin/class-settings-fields.php:827
+msgid "No page selected"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:678
+msgid "General Application Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:679
+msgid "Select a WordPress page where you will present a \"General Application.\" This is where job seekers will apply as a general candidate but not to a specific firm. This option may not need to be set unless using layouts the feature functions/shortcodes that reference it."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:685
+msgid "Confirmation Method"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:686
+msgid "When a user completes an application, they will redirect to a confirmation and \"thank you\" screen. You can redirect users to the job detail page with the \"thank you\" added to the top, you may redirect users to an automatically generated confirmation page, or you can direct users to a custom WordPress page where you customize the message, look, and feel."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:688
+msgid "Add Confirmation to Job Detail Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:689
+msgid "Generate Confirmation Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:697
+msgid "Custom Confirmation Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:698
+msgid "Choose the custom WordPress page where application confirmations should be redirected to. Leaving this blank will cause the application links to go to your home page."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:704
+msgid "\"Resume\" or \"CV\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:706
+msgid "as \"Resume\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:707
+msgid "as \"CV\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:708
+msgid "as \"Curriculum Vitae\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:711
+msgid "What does your business call the work history and education summary document?"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:716
+msgid "Default Application Fields"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:717
+msgid "By default, the checked fields will display when the application or application shortcode is shown. A simple filter added to your theme functions.php file can add more fields as well."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:720
+msgid "Email"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:721
+msgid "Phone"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:723
+msgid "Message"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:724
+msgid "Resume/CV Upload"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:731
+msgid "Use Anti-Spam Honeypot"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:733
+msgid "When set to \"On\", Matador will set a \"trap\" for internet robots that make spam. This anti-spam method may cause usability issues for visitors using screen readers, and sophisticated spam bots can sometimes bypass these protections."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:738
+msgid "Use Bullhorn Resume/CV Processor"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:739
+msgid "Turn on or off resume processing. When processed, Bullhorn will read the candidate's resume/CV and fill their profile information from their resume/CV."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:745
+msgid "Classify Applications"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:747
+msgid "as Job Submission"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:748
+msgid "as Web Response"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:750
+msgid "When a Candidate is added as an applicant to a job, they can be marked as either a Submission or Web Response. Per Bullhorn documentation, a Job Submission should occur after a candidate is \"evaluated, interviewed, and otherwise assessed, and the parties involved have agreed that the Candidate may be suitable\", whereas a Web Response \"is an informal job submission\" and pending review. Matador allows you choose from either, depending on your organization\s workflow."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:756
+msgid "Prevent Duplicate Candidates"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:757
+msgid "Prior to creating a candidate record from an application, Matador will check your Bullhorn account for existing records with the matching email address and last name. When found, Matador will update that record with submitted information and apply the existing record for the job, preventing duplicate candidates. Turn off to create a new Bullhorn candidate for each application."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:763
+msgid "Prevent Multiple Job Submissions to Same Role"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:764
+msgid "Prevent an applicant from applying to the same role multiple times. If turned on, a candidate that submits a new application for a role they are already applied to (as a Web Response or Job Submission) will not result in another submission."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:770
+msgid "Preferred New Candidate \"Owner\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:772
+msgid "\"API User\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:773
+msgid "Job's \"Owner\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:774
+msgid "Job's \"Published Contact Recruiter\""
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:776
+msgid "When a new candidate is created in Bullhorn, the logged in Bullhorn user \"owns\" the candidate by default. When a Bullhorn API application adds a user, the \"API User\" gets assigned ownership. Matador can attempt to assign ownership to the published response recruiter or job owner. Note: this is a preference setting, and many factors can result in the default \"API User\" being assigned, including with \"General Applications\" and more."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:787
+msgid "Default Bullhorn \"Job\" to Apply To"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:788
+msgid "When an application is shown with the \"jobs-select\" field, or if you use custom local jobs, or if you set up a general application page not tied to a job, an application may be submitted without an associated Bullhorn job to submit to. This will create just a candidate, but some people do not use the candidates screen in Bullhorn and like to have these \"general applications\" sent to a \"General Job\". If you'd like to do this, enter the the Bullhorn ID for that \"General Job\" here."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:801
+msgctxt "Applications Privacy Settings Section Name"
+msgid "Consents, Privacy, and Data Security Settings"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:804
+msgid "Require Applicant to Agree to Privacy Policy"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:805
+msgid "Matador will add a field to the application form requiring users to acknowledge your site's Privacy Policy. You are unable to remove this from the form (via shortcodes, settings) if on."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:811
+msgid "Privacy Policy Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:812
+msgid "Choose the custom WordPress page where your Privacy Policy page is located. Leaving this blank will result in no link to Privacy Policy being added to your forms."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:818
+msgid "Require Applicant to Agree to Terms of Service"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:819
+msgid "Matador will add a field to the application form requiring users to acknowledge your site's Terms of Service."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:825
+msgid "Terms of Service Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:826
+msgid "Choose the custom WordPress page where your Terms of Service is located. When selected, the Terms of Service form field will display a link to the selected page."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:832
+msgid "Delete Local Application After Sync"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:833
+msgid "If on, an application will be immediately deleted from the WordPress site as soon as a successful sync is completed by Matador."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:849
+msgid "Send Applicant Confirmation"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:850
+msgid "Send the applicant an email confirmation of their application."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:856
+msgid "Send Notice to Recruiter"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:862
+msgid "Send Recruiter Notification After Sync"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:864
+msgid "If set to Off, recruiter notification will be sent immediately after submission by the candidate. If set to On, recruiter notification will be sent after the application is saved to Bullhorn. When On, email templates can show extra data like the Bullhorn ID of the candidate and include a link to the Bullhorn record, but if there is a disconnection or error no email will be sent at all."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:869
+msgid "Recruiter Type(s) to Notify"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:870
+msgid "Recruiter notifications are sent to the recruiters assigned to the job in Bullhorn. Select which types of assigned user(s) should be notified."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:872
+msgid "Job Owner"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:873
+msgid "Assigned User(s)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:874
+msgid "Published Contact Recruiter"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:880
+msgid "Fallback Recruiter to Notify"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:881
+msgid "If no recruiter email can be determined automatically, recruiter notifications will be sent to this email address."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:887
+msgid "Additional Recruiter(s)"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:888
+msgid "Optionally, also send copies of all applications to these email address(es)."
+msgstr ""
+
+#. translators: placeholder 1 is the Bullhorn API Field Name, placeholder 2 is a URL
+#: ../includes/admin/class-settings-fields.php:1083
+msgid "Based on your current settings, this site's %1$s should be %2$s."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:1107
+msgid "This setting is a Pro setting that requires Matador Jobs Pro."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:1115
+msgid "Longer log keeping available in Matador Jobs Pro."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:1121, ../includes/admin/class-settings-fields.php:1124, ../includes/admin/class-settings-fields.php:1128, ../includes/modules/class-google-indexing-module.php:253
+msgid "This setting is a Pro setting and requires Matador Jobs Pro."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:1134
+msgid "Application processing and syncing application data to Bullhorn is a feature of Matador Jobs Pro."
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:1135
+msgid "Application Page"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:1151
+msgctxt "Get Pro Settings Tab Name"
+msgid "Get Matador Jobs Pro"
+msgstr ""
+
+#: ../includes/admin/class-settings-fields.php:1161
+msgctxt "Go Pro Settings Section Name"
+msgid "Get More Out of Matador Jobs"
+msgstr ""
+
+#. translators:: the elsewhere translated name of the taxonomy is the placeholder.
+#: ../includes/admin/class-settings-fields.php:1247
+msgid "%1$s URL Slug"
+msgstr ""
+
+#: ../includes/admin/class-settings-validators.php:163
+msgid "The page does not exist."
+msgstr ""
+
+#: ../includes/admin/class-settings-validators.php:148
+msgid "The submitted field was not a page."
+msgstr ""
+
+#: ../includes/admin/class-settings-validators.php:156
+msgid "This page is not published. Publish it first."
+msgstr ""
+
+#: ../includes/admin/class-settings.php:115
+msgid "All options must be declared before they can be saved. Option submitted: "
+msgstr ""
+
+#: ../includes/admin/class-settings.php:273
+msgid "Matador Settings saved."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:70
+msgid "Unable to update as the EDD ID is missing - either core plugin files have been modified, or you are running a development version"
+msgstr ""
+
+#: ../includes/admin/class-updater.php:142
+msgid "MatadorJobs.com licensing service responded with error. Please try again later."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:135
+msgid "Cannot reach MatadorJobs.com licensing service due to internal error. WordPress error code %1$s and error message \"%2$s.\""
+msgstr ""
+
+#: ../includes/admin/class-updater.php:161
+msgid "Matador Jobs Pro activation request responded with: %s"
+msgstr ""
+
+#: ../includes/admin/class-updater.php:182
+msgid "Deactivating license key %s from url %s."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:272
+msgid "Your license key is expired. <a href=\"%s\" target=\"_blank\">Renew your license</a>."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:276
+msgid "Your license key has been disabled. This is often due to a refund or billing issue."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:279
+msgid "Invalid license."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:283
+msgid "Your license is not active for this URL."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:286
+msgid "This appears to be an invalid license key for this item."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:290
+msgid "Your license key has reached its activation limit. <a href=\"%s\" target=\"_blank\">Manage Your License</a>."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:293
+msgid "Your license is valid and activated. Your site will receive automatic updates."
+msgstr ""
+
+#: ../includes/admin/class-updater.php:296
+msgid "An error occurred, please try again."
+msgstr ""
+
+#: ../includes/admin/class-upgrade.php:78
+msgctxt "Upgrade Matador Admin Page Title"
+msgid "Upgrade Matador"
+msgstr ""
+
+#: ../includes/admin/class-upgrade.php:91
+msgctxt "Upgrade Matador Admin Page Menu Label"
+msgid "Upgrade"
+msgstr ""
+
+#: ../includes/admin/class-upgrade.php:136
+msgid "Please click here to complete the Matador Jobs upgrade."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:265
+msgid "We passed bad data to the save candidate function the data was: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:290
+msgid "We got an error when creating a remote candidate the returned error was: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:288
+msgid "We got an error when updating a remote candidate (%s) the returned error was: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:518
+msgid "We didn't find the id passed to primarySkills"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:640
+msgid "The secondaryOwner(s) ID(s) do not match Bullhorn users. Will skip."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:646
+msgid "The secondaryOwner ID matches the primary owner ID. Will skip."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:690
+msgid "Requesting Bullhorn users data."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:737
+msgid "Bullhorn request corporate users operation timed out"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:743
+msgid "Bullhorn request corporate users encountered an error. This may impact the remainder of the sync routine."
+msgstr ""
+
+#. translators: Placeholder is for number of found companies.
+#: ../includes/bullhorn/class-bullhorn-candidate.php:760
+msgid "Bullhorn request corporate users found %1$s corporate users."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:751
+msgid "Bullhorn request corporate users found no corporate users."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:798
+msgid "We didn't find the id passed to categories"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:856
+msgid "We didn't find the id passed to specialties"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:913
+msgid "We didn't find the id passed to businessSectors"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:1178
+msgid "Candidate(#%d) is not submitted as a Web Response/Job Submission to Job(#%d) per settings."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:1370
+msgid "Parse resume cannot be called without a file."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-candidate.php:1380
+msgid "Resume/CV File Size: "
+msgstr ""
+
+#. translators: 1. Submitted file size in mb. 2. Max allowed file size in mb.
+#: ../includes/bullhorn/class-bullhorn-candidate.php:1407
+msgid "Resume/CV file size exceeds Bullhorn limit of %1$smb. Will not submit resume file to Bullhorn for processing."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:259
+msgid "Invalid credentials were provided to credentials update."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:266
+msgid "An invalid token type was provided to a credentials update."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:313
+msgid "Checking Bullhorn Client ID."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:400
+msgid "A redirect URI check was indeterminate because of a missing valid Client ID or Client Secret."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:454
+msgid "A redirect URI check yielded an Error."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:450
+msgid "A redirect URI check yielded a WP error"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:432
+msgid "A redirect URI check yielded a bad Client ID"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:443
+msgid "A redirect URI check yielded a valid Redirect URI."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:519
+msgid "User initiated an authorization for Bullhorn."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:568
+msgid "An authorization was attempted with missing or unsaved API credentials. At least Client ID and Client Secret are required."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:559
+msgid "A complete authorization is being sent to Bullhorn."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:557
+msgid "A manual authorization is required. User will be redirected."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:594
+msgid "System initiated an automatic authorization attempt."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:603
+msgid "System determined settings are incomplete and we cannot support an automatic authorization attempt."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:610
+msgid "System determined the redirect URI is not set at Bullhorn, cannot automatically reauthorize."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:615
+msgid "System determined the Client ID is invalid, cannot automatically reauthorize."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:618
+msgid "System determined site is able to support automatic reauthorization attempt."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:667
+msgid "Automatic reauthorization failed due to site rejecting authorization callback. Will retry later, but if this persists, please review your server configuration."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:680
+msgid "Automatic reauthorization error code received from Bullhorn. Error: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:676
+msgid "Automatic reauthorization code retrieved. Will log in."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:706
+msgid "Automatic reauthorization failed due to invalid username or password."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:720
+msgid "Automatic reauthorization failed due to user action required at Bullhorn Login Screen."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:724
+msgid "Automatic reauthorization failed due to unknown reason. Will try again on next scheduled sync."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:657
+msgid "Automatic reauthorization failed due to WordPress Remote error. Will retry later, but if this persists, please review your server configuration."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:771
+msgid "Cannot authorize without credentials."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:838
+msgid "Authorization failed due to a timeout when your site was accessing Bullhorn"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:826
+msgid "Bullhorn could not authorize your site due to an API Internal Server error."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:820
+msgid "Bullhorn could not authorize your site due to a bad request: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:859
+msgid "Starting Bullhorn Refresh Token."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:873
+msgid "Refreshing a token requires existing credentials. User intervention required."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:877
+msgid "Refreshing a token requires API Client ID. User intervention required."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:881
+msgid "Refreshing a token requires API Secret. User intervention required."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:903
+msgid "Request to refresh token was rejected or timed out. Bullhorn may be down. Error: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:935
+msgid "Bullhorn refresh token failed with other error: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:935
+msgid "HTTP Code"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:932, ../includes/bullhorn/class-bullhorn-connection.php:925
+msgid "Bullhorn refresh token failed with error: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:913
+msgid "Bullhorn Refresh Token complete."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:949
+msgid "You are disconnected from Bullhorn. We were unable to refresh the token and could not recover the connection."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:992
+msgid "Logging into Bullhorn."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1000, ../includes/bullhorn/class-bullhorn-connection.php:1001
+msgid "Site is not authorized to connect with Bullhorn. User intervention is required."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1012
+msgid "Login failed to Bullhorn, unable to refresh token."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1030
+msgid "Login failed due to timeout."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1062
+msgid "Error unknown"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1067
+msgid "Login failed to Bullhorn error: "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1057
+msgid "Successfully logged into Bullhorn."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1093
+msgid "Bullhorn requests require a logged in instance."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1096
+msgid "Bullhorn requests require a method and not null params array."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1099
+msgid "Bullhorn requests require a valid HTTP method."
+msgstr ""
+
+#. translators: Placeholder is for API Method call.
+#: ../includes/bullhorn/class-bullhorn-connection.php:1103
+msgid "Starting Bullhorn request to endpoint %s."
+msgstr ""
+
+#. translators: placeholder is for the API URL call
+#: ../includes/bullhorn/class-bullhorn-connection.php:1124
+msgid "Initiating Bullhorn %s Request to URL %s"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1152
+msgid "Bullhorn request timed out."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1146
+msgid "Completed Bullhorn request to endpoint %s."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1175
+msgid "Method called with invalid parameters."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1199
+msgid "The content is missing"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1184
+msgid "The file path was not set or invalid."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-connection.php:1212
+msgid "The file type was invalid."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-corporation.php:87
+msgid "We were unable to fetch companies from Bullhorn. See your logs for more information"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:94
+msgid "Starting Sync with bullhorn."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:104
+msgid "Bullhorn not logged in and cannot import."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:144
+msgid "Bullhorn Jobs Sync completed successfully at "
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:146
+msgid "Finished Sync with bullhorn."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:121
+msgid "We encountered an error during sync and ended sync early. Will try again later."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:224, ../src/Sync/Bullhorn/Jobs.php:231, ../src/Sync/Bullhorn/Jobs.php:330
+msgid "Operation failed for an unknown reason. Raw response data will be output. Please contact Matador Support."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:222, ../src/Sync/Bullhorn/Jobs.php:229, ../src/Sync/Bullhorn/Jobs.php:328
+msgid "Bullhorn Request Jobs failed due to Bullhorn error. Will stop routine and try again later. Error message: %s"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:220, ../src/Sync/Bullhorn/Jobs.php:227, ../src/Sync/Bullhorn/Jobs.php:326
+msgid "Operation timed out. Will try again."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:233, ../src/Sync/Bullhorn/Jobs.php:246
+msgid "Sync found no eligible jobs for import."
+msgstr ""
+
+#. translators: Placeholder is for number of found jobs.
+#: ../includes/bullhorn/class-bullhorn-import.php:245, ../src/Sync/Bullhorn/Jobs.php:254
+msgid "Sync found %1$s jobs."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:339
+msgid "Matador found duplicate entries for your jobs. Will remove newest copies."
+msgstr ""
+
+#. translators: Placeholder(s) are for numeric ID's of local entry (WP Post) and remote entry (ie: Bullhorn Job)
+#: ../includes/bullhorn/class-bullhorn-import.php:343
+msgid "Removing duplicate local entry #%1$s for remote id #%2$s."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:349
+msgid "No existing jobs were found"
+msgstr ""
+
+#. translators: placeholder is number of jobs found.
+#: ../includes/bullhorn/class-bullhorn-import.php:355
+msgid "%s existing jobs were found"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:522
+msgid "Starting taxonomies sync."
+msgstr ""
+
+#. translators: Placeholder for datettime.
+#: ../includes/bullhorn/class-bullhorn-import.php:533
+msgid "Finished Category Sync with bullhorn."
+msgstr ""
+
+#. translators: placeholder for organization ID
+#: ../includes/bullhorn/class-bullhorn-import.php:568
+msgid "Requesting organization URL for organization id #%s"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:590
+msgid "Call to ClientCorporation failed. Client Corporation data is set to blank."
+msgstr ""
+
+#. translators:: placeholder 1 is Job ID
+#: ../includes/bullhorn/class-bullhorn-import.php:633
+msgid "Bullhorn Job #%1$s is was in recent synced list skipping this time."
+msgstr ""
+
+#. translators: Placeholders are for Bullhorn ID
+#: ../includes/bullhorn/class-bullhorn-import.php:721, ../src/Sync/Bullhorn/Jobs.php:472
+msgid "Bullhorn Job #%1$s is not created."
+msgstr ""
+
+#. translators: Placeholders are for Bullhorn ID
+#: ../includes/bullhorn/class-bullhorn-import.php:726, ../src/Sync/Bullhorn/Jobs.php:477
+msgid "Bullhorn Job #%1$s is new and will be added."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:688, ../src/Sync/Bullhorn/Jobs.php:445
+msgid "Bullhorn Job #%1$s exists as WP post #%2$s and is skipped."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:694
+msgid "Bullhorn Job #%1$s was not modified since last import skipping save."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:703, ../src/Sync/Bullhorn/Jobs.php:455
+msgid "Bullhorn Job #%1$s exists as WP post #%2$s and is updated."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:700, ../src/Sync/Bullhorn/Jobs.php:451
+msgid "Bullhorn Job #%1$s exists as WP post #%2$s and is force updated due to user action."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:743, ../src/Sync/Bullhorn/Jobs.php:492
+msgid "Unable to save job."
+msgstr ""
+
+#. translators: Placeholder is Job ID number.
+#: ../includes/bullhorn/class-bullhorn-import.php:753, ../src/Sync/Bullhorn/Jobs.php:496
+msgid "Bullhorn Job #%1$s has been imported."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:906
+msgid "More than 5 terms doing a full term sync"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:1512
+msgid "Remote"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:1528
+msgid "Hybrid"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:2224
+msgid "Requesting currency Format"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:2267
+msgid "More than 5 assignedUsers doing a full sync"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:2299
+msgid "Unable to fetch additional assignedUsers: no WordPress ID provided for the job"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:2313
+msgid "Unable to fetch additional assignedUsers: no job source ID found"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:2335
+msgid "Additional assignedUsers data successfully retrieved"
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-import.php:2362
+msgid "Requesting Bullhorn user data for user ID %1$s"
+msgstr ""
+
+#. translators: placeholder is Job ID
+#: ../includes/bullhorn/class-bullhorn-import.php:2402
+msgid "Delete Job(%1$s)."
+msgstr ""
+
+#: ../includes/bullhorn/class-bullhorn-lead.php:352
+msgid "Call to create note returned an error: "
+msgstr ""
+
+#: ../includes/modules/class-campaign-tracking.php:137
+msgid "Collect User Traffic Information"
+msgstr ""
+
+#: ../includes/modules/class-campaign-tracking.php:138
+msgid "Depending on user settings, Matador can collect information about inbound user traffic and include that in the \"source\" field for new candidate and new job submissions. Note: may require additional setup for GDPR compliance."
+msgstr ""
+
+#: ../includes/modules/class-campaign-tracking.php:730
+msgctxt "The name of the source when a direct or unknown referrer. Should match Google Analytics for this language"
+msgid "direct(none)"
+msgstr ""
+
+#: ../includes/modules/class-campaign-tracking.php:731
+msgctxt "The name of the source when a social network referrer. Should match Google Analytics for this language"
+msgid "social"
+msgstr ""
+
+#: ../includes/modules/class-campaign-tracking.php:732
+msgctxt "The name of the source when a known non-social network, non-search referrer. Should match Google Analytics for this language"
+msgid "referral"
+msgstr ""
+
+#: ../includes/modules/class-campaign-tracking.php:733
+msgctxt "The name of the source when an organic search referrer. Should match Google Analytics for this language"
+msgid "organic"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:111
+msgid "Unable to connect to Google API Login due to missing keys. Set them in your settings file."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:135
+msgid "The key file is bad"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:150, ../includes/modules/class-google-indexing-api.php:236
+msgid "Calling Google API with:"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:156, ../includes/modules/class-google-indexing-api.php:242, ../includes/modules/class-google-indexing-api.php:355
+msgid "Got back from Google APIs:"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:160
+msgid "Unable to reach Google API Login servers for new login token. Error: "
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:164
+msgid "Got back an Error with this message:"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:172
+msgid "We failed to get a token from the Google API Error: "
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:176
+msgid "We failed to get a token from the Google API check for an error message in the data returned from Google above."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:184, ../includes/modules/class-google-indexing-api.php:188
+msgid "Google API Login request complete. Saved new login token."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:266
+msgid "Successfully reported new URL to Google Indexing API."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:270
+msgid "It worked you can now turn Google Indexing API on :-)"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:256, ../includes/modules/class-google-indexing-api.php:316
+msgid "Google Indexing API request failed and responded with an error. Error: "
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:260
+msgid "We failed to add the URL to the index. Please look at the error message and check our Doc for fixes for common errors "
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:262
+msgid "DO NOT turn Google Indexing on until you have solved this error!!"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:248, ../includes/modules/class-google-indexing-api.php:309, ../includes/modules/class-google-indexing-api.php:345
+msgid "Unable to reach Google Indexing API. Error: "
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:318
+msgid "Successfully reported expired URL to Google Indexing API."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-api.php:352
+msgid "Google Indexing API status request failed and responded with an error. Error: "
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:180
+msgid "The Googlebot Indexed Job Posting with the URL: %s"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:197
+msgid "Log Googlebot Visits to Jobs"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:201
+msgid "All Googlebot Traffic"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:202
+msgid "Only Googlebot Traffic After Indexing API Call"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:205
+msgid "Whether Matador should log Googlebot visits to Job Listings. Great for observing response time to jobs. (May affect site performance if set to \"All\".)"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:210
+msgid "Use Google Indexing API"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:213
+msgid "Whether Matador will notify Google immediately about new, updated, or removed jobs, which means faster listings on Google for Jobs."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:218
+msgid "Google Indexing API private_key:"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:221
+msgid "Copy & Paste the private_key value from your Google Indexing API keys file. Without enclosing quotes"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:221
+msgid "View our Help Docs page on this topic."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:227
+msgid "Google Indexing API client_email:"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:230
+msgid "Copy & Paste the client_email value from your Google Indexing API keys file. Without enclosing quotes"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:230
+msgid "After saving use this page to test it works."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:238
+msgid "This field is disabled until you have entered your API key and email."
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-module.php:239
+msgid "(You may need to reload the page once after saving.)"
+msgstr ""
+
+#: ../includes/modules/class-google-indexing-testing.php:29, ../includes/modules/class-google-indexing-testing.php:30
+msgid "Welcome"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:25, ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:98, ../includes/admin/templates/bullhorn-connection-assistant-complete.php:206
+msgid "Authorize Site"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:89
+msgid "The time has come to finally connect your site to Bullhorn. When you click on &quot;Authorize&quot;, you will be redirected to Bullhorn's site where you will be asked to log in with your API Username and Password and accept the terms and conditions. After you finish that step, you will be returned here."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:106
+msgid "Having an issue? Read this!"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:111
+msgid "There is a known issue when logging into Bullhorn where users with brand new API credentials get a \"HTTP 500 Error\" when attempting to authorize their site. This issue only affects the first login. We are working with our Bullhorn partners to resolve the cause of the error."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:115
+msgid "In the meantime, we have a simple work around. The issue is caused by having a Bullhorn cookie saved to browser, so there are three ways to fix this:"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:118
+msgid "Clear your cookies and re-try authorization."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:119
+msgid "Use a Private Browsing/Incognito window, and re-try authorization."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:120
+msgid "Advanced users may use a cookie manager to selectively remove Bullhorn-related cookies, and retry authorization."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:123
+msgid "We appreciate your patience while we work with our Bullhorn partners to resolve this issue. Reminder: once you've logged in for the first time, you will never need to do this again!"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:67
+msgid "Before we can authorize your site, you must have a Permalink Structure defined."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:74
+msgid "The time has come to finally connect your site to Bullhorn. Unfortunately, Matador requires your site supports \"Pretty Permalinks\" and that a Permalink structure, other than \"Plain\" is enabled. <a href=\"%s\" target=\"_blank\">Edit your permalinks on this options page</a>, and be sure to choose any option other than \"plain\". Once you've made that change, return here to continue."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:81
+msgid "For more information on \"Pretty Permalinks\", <a href=\"%s\">visit this WordPress support document</a>."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:135, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:277, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:159, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:101, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:44, ../includes/admin/templates/bullhorn-connection-assistant-credentials.php:72, ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:122, ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:82, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:85
+msgid "Go Back"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:142, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:284, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:166, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:108, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:51, ../includes/admin/templates/bullhorn-connection-assistant-credentials.php:80, ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:129, ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:89, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:92, ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:77
+msgid "Exit Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:34
+msgid "Congratulations! You've connected to Bullhorn."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:40
+msgid "Congratulations. You are now connected. Use the \"Complete Connection Assistant button\" to advance to the connection information screen, where you can review your Bullhorn settings, see tools and information about your Bullhorn connection, and test your site's ability to auto-reconnect."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-authorize.php:50
+msgid "Complete Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:185
+msgid "Unregistered Callback URI"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:191
+msgid "Callback URI is not Registered with Bullhorn"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:197, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:139
+msgid "When two software services talk to each other, like Matador and Bullhorn, they need to agree on a few things. One is where they'll send each other messages. Each software &quot;listens&quot; for each other to send messages to specific URLs."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:203
+msgid "For security purposes, Bullhorn requires that the callback URI be on a list of pre-approved allowed callback URIs before Matador can talk to it. We've checked: your site's callback URI is not valid. Before we can continue, you will need to get it added to the list of approved callback URIs."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:209
+msgid "You will need to send an email to Bullhorn support to request they add this URI to your allowed API Redirect URI's list. If you've already asked them to do this and you're still seeing this message, its possible they didn't enter it exactly. This is callback or redirect URI for Matador."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:227
+msgid "If you plan to use Matador on both a staging and a production site, you should ask for both site's callback URIs to be registered at the same time. It will save you from delays later on."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:234
+msgid "To help you explain to them what you need, feel free to copy and paste, edit, and send this email to Bullhorn Support"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:240
+msgid "Dear Bullhorn Support"
+msgstr ""
+
+#. translators: ignore the placeholder.
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:242, ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:45, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:46
+msgid "We will be using %1$s with WordPress to integrate data from our Bullhorn account to our website with your API."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:242, ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:45, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:46
+msgid "Matador Jobs Board"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:243
+msgid "Please add these URL's to our list of allowed API Redirect URIs too:"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:244
+msgid "It is important that it be saved exactly as we include it below."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:245
+msgid "This is for the API credentials that use the follow ClientID: "
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:249, ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:52, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:52
+msgid "Thank you for your help!"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:250, ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:53, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:53
+msgid "YOUR NAME"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:258, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:88
+msgid "Re-check API URI Redirect"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:271
+msgid "It can take up to 2 business days for Bullhorn to reply, but we know sometimes it is done in a few hours. You can leave the connection assistant and return right here to where you left off by clicking on the notice at the top of your screen or the \"Connect to Bullhorn\" button on Matador Settings once you're ready. Once you get a reply from Bullhorn that says your API callback is updated, return to the connection assistant, and you will be able to continue to the next step, provided Bullhorn didn't make a mistake."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:127
+msgid "Authorize Bullhorn"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:133
+msgid "Callback URI is Registered."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:145
+msgid "For security purposes, Bullhorn requires that the callback URI be on a list of pre-approved allowed callback URIs before Matador can talk to it. Congratulations, your site's callback URI was valid, so we can move onto the next step!"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:153
+msgid "In the next and final step, we'll try to authorize your site with Bullhorn."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:173, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:115, ../includes/admin/templates/bullhorn-connection-assistant-callback.php:58, ../includes/admin/templates/bullhorn-connection-assistant-credentials.php:88, ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:136, ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:96, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:99, ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:84
+msgid "Next Step"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:70
+msgid "Unable to Check Redirect URI"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:77
+msgid "Your site is unable to check if your Redirect URI is Registered with Bullhorn. This is usually caused by an incorrect or missing Client ID or Client Secret and/or if the Bullhorn service is currently down, eg: undergoing maintenance."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:83
+msgid "You can choose to continue with the connection assistant, but we recommend you Go Back one step and verify your Client ID and Client Secret is correct first. If you continue to have issues, make sure Matador Event Logging is on, try again, and send a copy of your Event Log to Matador support."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:27
+msgid "Skip Callback Check"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-callback.php:34
+msgid "Your site is set to a null redirect URL, which is not recommended and useful only in developer mode for advanced users. We will skip this step in the connection assistant."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:24
+msgid "Bullhorn Connection Settings and Tools"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:46
+msgid "Your site is not connected to Bullhorn. Re-connect by clicking on the \"Authorize\" button below."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:36, ../includes/admin/templates/form-fields/field-bullhorn-api-connect.php:68
+msgid "Your site is connected to Bullhorn!"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:84
+msgid "Matador is unable to check for a valid Callback URI. This is sometimes caused by a missing or invalid Client ID or Client Secret. Other causes are logged in the Matador Event Log. This may or may not signify an issue with your site."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:85, ../includes/admin/templates/bullhorn-connection-assistant-complete.php:76
+msgid "Troubleshoot."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:75
+msgid "Callback URI is not registered with Bullhorn."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:66
+msgid "Your site is set to a null redirect URL, which is not recommended and useful only in developer mode for advanced users. Matador cannot check if your URI Redirect is set."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:104
+msgid "Your site is connected to Bullhorn with a User ID that does not match the Bullhorn API User ID in your settings. This will cause Matador to behave in unexpected ways; we at Matador call this \"the cookie bug.\""
+msgstr ""
+
+#. translators: Placeholder 1 and 2 are user ID strings for the Bullhorn system.
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:107
+msgid "You are authenticated as %1$s when your declared user should be %2$s."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:109
+msgid "Read our help document on how to resolve this issue."
+msgstr ""
+
+#. translators: placeholder is a list of password-unsafe characters.
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:129
+msgid "Your API Password contains URL unsafe characters. While valid, this will cause automatic reconnects to fail. Please update your password to exclude the following characters: %s"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:154
+msgid "Your site is not able to attempt automatic reconnects. Automatic reconnects require an API User and Password and valid callback URI."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:144
+msgid "Your site is set up for automatic reconnect attempts."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:191
+msgid "Your Matador Jobs job board URL on this site is set in Bullhorn as your \"Career Portal\" URL."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:170
+msgid "If this site is your primary job board, your \"careerPortalDomainRoot\" should be %s."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:199
+msgid "Bullhorn Connection Actions"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:214
+msgid "Deauthorize Site"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:222
+msgid "Test Auto Reconnect"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:230
+msgid "Reset Assistant"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:237
+msgid "Edit Bullhorn Connection Settings"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:276
+msgid "You must have the following URL registered with Bullhorn in order for Matador to be able to connect."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:288, ../includes/admin/templates/settings.php:218
+msgid "Save Changes"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-complete.php:291
+msgid "Save & Exit"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-credentials.php:24
+msgid "Bullhorn API Credentials"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-credentials.php:31
+msgid "Input the credentials you got from Bullhorn. The API User ID and API User Password are not required, but we recommend they be provided as it allows us to streamline your authorization process and attempt to automatically reconnect when your site becomes disconnected from Bullhorn."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-credentials.php:67
+msgid "After you advance to the next step, we'll first check that you provided a valid Client ID. If not, we'll bring you back here and let you know. If your Client ID is valid, we'll advance and use these credentials to test if your callback URI is properly registered. Your browser may take up to 30 seconds to complete this check."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:24
+msgid "Select a Regional Datacenter"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:30
+msgid "To improve speed for its users, Bullhorn has servers located across the world. Your Bullhorn account lives on a server &quot;cluster&quot; which is located at one of many server locations across the world. Each server location shares one API datacenter."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:36
+msgid "When you log in to Bullhorn, your web browser is automatically told where in the world your account is located, and you usually don't notice it. When Matador accesses your account with the API, we can speed up your site by telling Bullhorn that we already know where your account is located."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:42
+msgid "Unfortunately, determining your Datacenter may require you to contact Bullhorn. No fear, though as this setting is easy to change later on. If you don't know your datacenter, choose one physically near to you, contact Bullhorn to get the cluster after you complete setup, and change it if your guess was wrong."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:62
+msgid "If your cluster is..."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:63
+msgid "Choose this option."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:69
+msgid "North America Eastern"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:73
+msgid "North America Western"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:77
+msgid "North America Western (Cluster 50)"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:81
+msgid "Asia/Pacific Singapore"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:85
+msgid "Asia/Pacific Australia"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:89
+msgid "Europe United Kingdom"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:93
+msgid "Europe Germany"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:97
+msgid "Europe French"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:101
+msgid "UK Sandbox Environments"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:105
+msgid "US Sandbox Environments"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-datacenter.php:116
+msgid "After you click on \"Next Step\" below, we'll take you to a page where you can input your Bullhorn API Credentials."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:24
+msgid "Lost/Forgot Bullhorn API Credentials"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:32
+msgid "If you forgot your API Credentials, Bullhorn is pretty good about getting them for you with a short, often emailed, support request. Since you will be taking the time to get everything set up, make sure you get everything you need, including the four API credentials and your callback or redirect URI registered. To help you know what to say, we wrote this email for you to copy-and-paste, make a few updates, and send to them."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:43, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:43
+msgid "Dear Bullhorn Sales and Support"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:46
+msgid "We believe we have access to the Web Developer API for our COMPANY NAME, but we forgot or lost our credentials."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:47
+msgid "Can you please either reset or retrieve our credentials for us?"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:48
+msgid "At the minimum, we will need the API Client ID, API Client Secret ID, API User ID, API User Password, and the server cluster id for our account."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:49, ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:49
+msgid "Also, please also register and allow these following callback URL's:"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:62
+msgid "If you plan to use Matador on both a staging and a production site, you should ask for URLs from both sites to be registered in this email. It will save you from delays later on."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-forgot.php:73
+msgid "It can take up to 2 business days for Bullhorn to reply, but we know sometimes it is done in a few hours. You can leave the connection assistant and return right here to where you left off by clicking on the notice at the top of your screen or the \"Connect to Bullhorn\" button on Matador Settings once you're ready. Once you have your credentials, come back, and click on \"Next Step\"."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:24
+msgid "Request API Credentials from Bullhorn"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:31
+msgid "If you haven't asked Bullhorn for API access yet, you will need to. This may require a call-in to sales or support. Since you will be taking the time to get everything set up, make sure you get everything you need, including the four API credentials and your callback or redirect URI registered. To help you with this, feel free to copy-and-paste this email and send it, or use it as a script when calling them on the phone."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:44
+msgid "We would like to request access to the Web Developer API for our COMPANY NAME."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:47
+msgid "Can you please set us up for access?"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:48
+msgid "At the minimum, we will need an API Client ID, API Client Secret ID, API User ID, API User Password, and server cluster for our account."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:62
+msgid "If you plan to use Matador on both a staging and a production site, you should ask for both sites to be registered at the same time. It will save you from delays later on."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare-get.php:73
+msgid ""
+"It can take up to 2 business days for Bullhorn to reply, but we know sometimes it is done in a \n"
+"			few hours. You can leave the connection assistant and return right here to where you left off by \n"
+"			clicking on the notice at the top of your screen or the 'Connect to Bullhorn' button on Matador\n"
+"			Settings once you're ready. Once you have your credentials, come back, and click on 'Next Step'."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:24
+msgid "Welcome to Matador"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:31
+msgid "Welcome to Matador. As you know, Matador makes it so your WordPress powered website can talk to your Bullhorn account, including downloading job data from and uploading candidate applications to Bullhorn. To make this magic happen, we need to first connect your site to Bullhorn."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:36
+msgid "To connect your site to Bullhorn, you'll need a few things:"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:40
+msgid "A Bullhorn account with API Access turned on."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:41
+msgid "An API Client ID"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:42
+msgid "An API Client Secret"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:43
+msgid "An API User ID"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:44
+msgid "An API User Password"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:45
+msgid "The Matador Jobs callback URI registered to your Allowed API Redirect URI list at Bullhorn."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:50
+msgid "To get started, let's check if you have what you need to get connected. Select from the following list a best description of your preparedness for using Matador with the Bullhorn API:"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:56
+msgid "I don't have API access or I'm not sure."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:60
+msgid "I have API access, but I forgot my credentials."
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:64
+msgid "I have everything I need, lets go!"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-prepare.php:68
+msgid "I know what I'm doing, skip the Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-progress.php:36
+msgid "Prepare"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-progress.php:44
+msgid "Credentials"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-progress.php:48
+msgid "Callback URI"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant-progress.php:52
+msgid "Authorize"
+msgstr ""
+
+#: ../includes/admin/templates/bullhorn-connection-assistant.php:33
+msgid "Bullhorn Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/templates/settings.php:41
+msgid "Matador Settings"
+msgstr ""
+
+#: ../includes/admin/templates/upgrade.php:32
+msgid "Upgrade Matador"
+msgstr ""
+
+#: ../includes/admin/templates/upgrade.php:68
+msgid "All Upgrades Complete"
+msgstr ""
+
+#: ../includes/admin/templates/upgrade.php:70
+msgid "Thank you for upgrading Matador."
+msgstr ""
+
+#: ../includes/admin/templates/upgrade.php:72
+msgid "Return to Matador Settings"
+msgstr ""
+
+#: ../includes/admin/templates/upgrade.php:52
+msgid "Upgrade to %1$s"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-bullhorn-api-connect.php:78
+msgid "Your site is not connected to Bullhorn. Use the Connection Assistant to connect."
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-bullhorn-api-connect.php:92
+msgid "Connection Assistant"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-bullhorn-api-connect.php:103
+msgid "Sync"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-bullhorn-api-connect.php:104
+msgid "Hard Sync (Break Cache)"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-bullhorn-api-connect.php:109
+msgid "Sync Just Tax"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-bullhorn-api-connect.php:110
+msgid "Sync Just Jobs"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:41
+msgid "Process Applications, Get World-Class Support, Gain Access to Awesome Add-Ons"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:45
+msgid "Matador Jobs Lite, formerly known as &quot;Bullhorn Staffing Job Listing for WP&quot;	was never supposed to be anything more than a project we built for one client and offered for free to the WordPress community. Two years later, you, our users, have proven to us that our little plugin wasn't so little anymore."
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:51
+msgid "We spent nearly a year completely rewriting our plugin, leaving no stone unturned. The result is something drastically different than where we started, but also ready for the big leagues. We believe we've built something incredible that simultaneously is the easiest-to-use, most reliable, and most fully-featured Bullhorn integration out there."
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:57
+msgid "Because of the size and scope of this project, we are proud to debut a premium product. We've put valuable features inside our premium offering, including:"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:62
+msgid "More Ways to Customize Your Job Feed"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:63
+msgid "Applications that are Automatically Added to Bullhorn"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:64
+msgid "Pick-and-Choose Extensions to Extend Functionality"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:65
+msgid "Integration with WP Job Manager"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:66
+msgid "Smart Caching of Data So You Don't Miss Out When Bullhorn is Down"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:67
+msgid "300+ Filters and Hooks"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:68
+msgid "Installation and Configuation Support Included"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:69
+msgid "Unlimited Email Support"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:74
+msgid "There are tons of features! Find out more about Matador Jobs Pro and Pro Plus."
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:80
+msgid "Learn More"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:86
+msgid "Note: Your Site Is In Legacy Mode"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-get-pro.php:90
+msgid "When you updated your site, we determined you are one of our Legacy users. Thanks for being with us for so long! New users of the \"Lite\" version will not have access to Application Processing. Beware that if you reset your data, install the plugin on a new site, or delete the plugin, you may lose access to Application Processing without an upgrade to Pro or Pro Plus. That said, if upgrade, we've added tons of features around Application Processing to make them more reliable, including local caching of applications to ensure no data loss."
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-license-key.php:80
+msgid "Enter your license key and then \"Activate Site\" to access automatic updates and add-ons."
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-license-key.php:83, ../includes/admin/templates/form-fields/field-license-key.php:108
+msgid "Activate License"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-license-key.php:96
+msgid "Deactivate Site"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-password.php:63
+msgid "Show"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-password.php:66
+msgid "Hide"
+msgstr ""
+
+#: ../includes/admin/templates/form-fields/field-toggle.php:62
+msgid "On"
+msgstr ""
+
+#: ../matador.php:72
+msgid "Multiple versions of the Matador Jobs plugin are active and only one is allowed at a time. Deactivate (and remove) the versions you will no longer use."
+msgstr ""
+
+#: ../matador.php:58
+msgid "The Matador Jobs plugin requires PHP 8.1 or later."
+msgstr ""
+
+#: ../src/CommandLine/Commands.php:41
+msgid "Starting sync"
+msgstr ""
+
+#: ../src/CommandLine/Commands.php:55
+msgid "Sync errored "
+msgstr ""
+
+#: ../src/CommandLine/Commands.php:59
+msgid "Sync finished"
+msgstr ""
+
+#: ../src/CommandLine/Matador.php:55
+msgid "Run tasks and automation for Matador Jobs Pro plugin."
+msgstr ""
+
+#. translators: %1$s is requirement, %2$s is version.
+#: ../src/Core/Activate.php:102
+msgid "%1$s version %2$s or greater"
+msgstr ""
+
+#: ../src/Core/Activate.php:112
+msgid "and"
+msgstr ""
+
+#. translators: %s is the missing PHP / WP version.
+#: ../src/Core/Activate.php:119
+msgid "We're sorry, but Matador Jobs Board plugin requires %s. Please update your system."
+msgstr ""
+
+#: ../src/Core/Install.php:63
+msgid "Matador was unable to make the folders where it stores file uploads. Please create the folder <kbd>wp-content/matador_uploads</kbd> and set its permissions to <kbd>644</kbd>"
+msgstr ""
+
+#: ../src/Core/Logger.php:81
+msgid "Matador did not find a log file directory and was unable to create one. Please add the folder <kbd>wp-content/matador_uploads</kbd> with permissions <kbd>644</kbd>"
+msgstr ""
+
+#: ../src/Core/Logger.php:116
+msgid "No can do! You may not clone an instance of the singleton class."
+msgstr ""
+
+#: ../src/Core/Logger.php:129
+msgid "No can do! You may not unserialize an instance of the singleton class."
+msgstr ""
+
+#: ../src/Core/Logger.php:410
+msgid "No Matador Activity Log files were found."
+msgstr ""
+
+#: ../src/Core/Logger.php:464
+msgid "Bad hashed log file removed."
+msgstr ""
+
+#: ../src/Core/Logger.php:454
+msgid "Activity log expired check caused an Exception on DateTimeImmutable. Log file not deleted."
+msgstr ""
+
+#: ../src/Core/Logger.php:460
+msgid "Expired activity log removed."
+msgstr ""
+
+#: ../src/Core/Monitor.php:56
+msgid "Matador Jobs did not check WP Cron as WP Cron is currently running."
+msgstr ""
+
+#: ../src/Core/Monitor.php:60
+msgid "Matador Jobs did not check WP Cron as your server is set to use system cron tasks."
+msgstr ""
+
+#: ../src/Core/Monitor.php:64
+msgid "The `DISABLE_WP_CRON` constant is set to true. WP-Cron is disabled and will not run on it's own."
+msgstr ""
+
+#: ../src/Core/Monitor.php:68
+msgid "The `ALTERNATE_WP_CRON` constant is set to true. This plugin cannot determine the status of your WP-Cron system."
+msgstr ""
+
+#: ../src/Core/Monitor.php:106
+msgid "WP Cron was working at last check."
+msgstr ""
+
+#: ../src/Core/Monitor.php:104
+msgid "Unexpected HTTP response code: %s"
+msgstr ""
+
+#: ../src/Core/Monitor.php:102
+msgid "WP "
+msgstr ""
+
+#: ../src/Core/Monitor.php:181
+msgid "A Matador Jobs cron task is at least 6 hours late. If this issue persists, it could indicate a possible problem with WP Cron tasks which are necessary for the function of Matador Jobs."
+msgstr ""
+
+#: ../src/Core/Monitor.php:231
+msgid "Matador Jobs detected a change in your site URL. This is usually caused by a migration from a development or staging environment to a production or live environment. Matador Jobs requires you reauthorize with Bullhorn when this occurs."
+msgstr ""
+
+#: ../src/Developer/BullhornAPIDebugger.php:70
+msgid "Debug the Bullhorn API"
+msgstr ""
+
+#: ../src/Developer/BullhornAPIDebugger.php:73
+msgid "The \"Debug the Bullhorn API\" feature is disabled in core Matador Jobs and Matador Jobs Pro as of version 3.8.7."
+msgstr ""
+
+#: ../src/Developer/BullhornAPIDebugger.php:74
+msgid "The feature, while useful, caused performance issues and made available advanced calls to the Bullhorn API without providing guard rails to protect users from making potentially irreversible actions on their live data."
+msgstr ""
+
+#: ../src/Developer/BullhornAPIDebugger.php:75
+msgid "The tool is still available to advanced users, for use at their own risk, as an extension plugin available on the Matador Jobs website."
+msgstr ""
+
+#: ../src/Developer/DevToolAbstract.php:50
+msgid "Classes inheriting from %1$s must have the constant %2$s defined in the child class."
+msgstr ""
+
+#: ../src/Email/AdminNoticeConsentObjectPermissionMessage.php:68, ../src/Email/AdminNoticeCronErrorMessage.php:68, ../src/Email/AdminNoticeDisconnectedMessage.php:72, ../src/Email/AdminNoticeGeneralMessage.php:69
+msgid "Matador wants to warn the administrator of an error, but email notices are disabled. Turn on in settings for future notices."
+msgstr ""
+
+#: ../src/Email/AdminNoticeConsentObjectPermissionMessage.php:75, ../src/Email/AdminNoticeCronErrorMessage.php:75, ../src/Email/AdminNoticeDisconnectedMessage.php:98, ../src/Email/AdminNoticeGeneralMessage.php:76
+msgid "Matador wants to warn the administrator of an error, but has already sent one recently."
+msgstr ""
+
+#. translators: Placeholder is the site name
+#: ../src/Email/AdminNoticeConsentObjectPermissionMessage.php:108
+msgid "Matador Jobs Plugin on %s is unable to save Candidate Consent data"
+msgstr ""
+
+#. translators: Placeholder is the site name
+#: ../src/Email/AdminNoticeCronErrorMessage.php:109
+msgid "Matador Jobs Plugin on %s is experiencing a cron issue requiring immediate intervention"
+msgstr ""
+
+#. translators: Placeholder is the site name
+#: ../src/Email/AdminNoticeDisconnectedMessage.php:136
+msgid "Matador Jobs Plugin on %s is experiencing a connection issue requiring immediate intervention"
+msgstr ""
+
+#. translators: Placeholder is the site name
+#: ../src/Email/AdminNoticeGeneralMessage.php:109
+msgid "Matador Jobs Plugin on %s is experiencing an error"
+msgstr ""
+
+#. translators: Placeholder 1 is the localized word, based on user settings, for Resume or CV and placeholder 2 is the applicant name.
+#: ../src/Email/ApplicationApplicantMessage.php:262
+msgid "%2$s, thank you for your %1$s submission"
+msgstr ""
+
+#. translators: Placeholder 1 is the applied job title, placeholder 2 is the applicant name, and placeholder 3 is the number of additional roles the candidate applied to
+#: ../src/Email/ApplicationApplicantMessage.php:275
+msgid "%2$s, Thank you for your application to %1$s and %3$s other positions"
+msgstr ""
+
+#: ../src/Email/ApplicationApplicantMessage.php:271
+msgid "%2$s, Thank you for your application to %1$s and 1 other position"
+msgstr ""
+
+#: ../src/Email/ApplicationApplicantMessage.php:268
+msgid "%2$s, Thank you for your application to %1$s"
+msgstr ""
+
+#: ../src/Email/ApplicationMessagesTrait.php:67
+msgid "Matador Jobs-powered job board"
+msgstr ""
+
+#. translators: Placeholder 1 is the localized word, based on user settings, for Resume or CV
+#: ../src/Email/ApplicationRecruiterMessage.php:336
+msgid "New %1$s Submission"
+msgstr ""
+
+#. translators: Placeholder 1 is the applied job title, Placeholder 2 is the number of additional roles applied to
+#: ../src/Email/ApplicationRecruiterMessage.php:349
+msgid "Submission Notification for %1$s and %2$s other positions"
+msgstr ""
+
+#: ../src/Email/ApplicationRecruiterMessage.php:345
+msgid "Submission Notification for %1$s and 1 other position"
+msgstr ""
+
+#: ../src/Email/ApplicationRecruiterMessage.php:342
+msgid "Submission Notification for %1$s"
+msgstr ""
+
+#: ../src/Email/Email.php:115
+msgid "Email from"
+msgstr ""
+
+#: ../src/Email/Email.php:403
+msgid "Email failed for unknown issue."
+msgstr ""
+
+#: ../src/Email/Email.php:406
+msgid "Email sent to "
+msgstr ""
+
+#: ../src/Email/Email.php:425
+msgid "No valid \"From\" email address"
+msgstr ""
+
+#: ../src/Email/Email.php:429
+msgid "No valid \"To\" email address"
+msgstr ""
+
+#: ../src/Email/Email.php:433
+msgid "No email subject"
+msgstr ""
+
+#: ../src/Email/Email.php:437
+msgid "No email content"
+msgstr ""
+
+#: ../src/Email/Email.php:441
+msgid "Email failed:"
+msgstr ""
+
+#: ../src/Email/MessageAbstract.php:227
+msgid "Email from Matador Jobs"
+msgstr ""
+
+#: ../src/Extension/ExtensionTrait.php:130
+msgid "There was an error initializing the Autoloader. Contact the developer."
+msgstr ""
+
+#. translators: Placeholder is the fully-qualified function name.
+#: ../src/Extension/ExtensionTrait.php:177
+msgid "Function %s must be overridden in child class."
+msgstr ""
+
+#. translators: the name of the plugin
+#: ../src/Extension/ExtensionTrait.php:322
+msgid "The plugin Matador Jobs Pro - %s Extension requires the Matador Jobs Pro plugin to be installed and active. Either activate the required plugin or deactivate the extension."
+msgstr ""
+
+#. translators: the name of the plugin, the Matador version
+#: ../src/Extension/ExtensionTrait.php:326
+msgid "The plugin Matador Jobs Pro - %s Extension requires the Matador Jobs Pro plugin to be at least version %s. Please update your version of Matador Jobs Pro."
+msgstr ""
+
+#. translators: the name of the plugin, the PHP version
+#: ../src/Extension/ExtensionTrait.php:330
+msgid "The plugin Matador Jobs Pro - %s Extension requires PHP Version %s or better. Contact your web host to upgrade so you can use the features offered by this plugin."
+msgstr ""
+
+#. translators: the name of the plugin, the name of the required extension(s)
+#: ../src/Extension/ExtensionTrait.php:334
+msgid "The plugin Matador Jobs Pro - %s Extension requires the following PHP extensions %s. Contact your web host to upgrade so you can use the features offered by this plugin."
+msgstr ""
+
+#: ../src/Extension/ExtensionTrait.php:336
+msgid "You are not supposed to use this function."
+msgstr ""
+
+#. translators: the plugin name.
+#: ../src/SoftwareLicensing/Update.php:248
+msgid "There is a new version of %1$s available."
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:278
+msgid "Update now."
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:267
+msgid "%1$sView version %2$s details%3$s or %4$supdate now%5$s."
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:259
+msgid "%1$sView version %2$s details%3$s."
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:254
+msgid "Contact your network administrator to install the update."
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:512
+msgid "You do not have permission to install plugin updates"
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:512
+msgid "Error"
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:534
+msgid "Checking for update of Matador Jobs plugin %s"
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:570
+msgid "Check for update of Matador Jobs plugin %s failed. Will retry at next scheduled check."
+msgstr ""
+
+#: ../src/SoftwareLicensing/Update.php:583
+msgid "Matador Jobs plugin %s update information unavailable, perhaps due to an invalid or insufficient license."
+msgstr ""
+
+#: ../src/Sync/Sync.php:182
+msgid "Starting Matador Sync (Experimental)"
+msgstr ""
+
+#: ../src/Sync/Sync.php:180
+msgid "Continuing a Matador Sync (Experimental)"
+msgstr ""
+
+#: ../src/Sync/Sync.php:196
+msgid "Running Sync Task: %s"
+msgstr ""
+
+#: ../src/Sync/Sync.php:202
+msgid "Completed Sync Task: %s"
+msgstr ""
+
+#: ../src/Sync/Sync.php:212
+msgid "Matador Sync (Experimental) complete."
+msgstr ""
+
+#: ../src/Sync/Sync.php:230
+msgid "Matador Sync (Experimental) incomplete but out of time. Will spawn a continuation."
+msgstr ""
+
+#: ../src/Sync/Sync.php:236
+msgid "Matador Sync (Experimental) spawning a continuation via REST API method."
+msgstr ""
+
+#: ../src/Sync/Sync.php:240
+msgid "Matador Sync (Experimental) spawning a continuation via HTTP Loopback method."
+msgstr ""
+
+#: ../src/Sync/Sync.php:274
+msgid "Matador Sync (Experimental) spawning a continuation via WP Cron. Expect delays."
+msgstr ""
+
+#: ../src/Utilities/Jwt.php:128
+msgid "OpenSSL unable to sign data"
+msgstr ""
+
+#: ../src/Editors/Blocks/Blocks.php:134
+msgid "Unable to generate css variables for block from given block data"
+msgstr ""
+
+#: ../src/Editors/Blocks/Blocks.php:193
+msgid "Unhandled style attribute passed to block:"
+msgstr ""
+
+#: ../src/Integrations/Bullhorn/Helper.php:83
+msgid "The country form field is skipped, as the Bullhorn Countries List is not synced. Please connect to and sync Bullhorn to download country data. This message is only shown to administrators."
+msgstr ""
+
+#: ../src/Rest/Endpoint/Application.php:92
+msgid "No form data was submitted."
+msgstr ""
+
+#: ../src/Rest/Endpoint/Application.php:101
+msgid "Invalid form data was submitted."
+msgstr ""
+
+#. translators: %s: routes()
+#. translators: %s: called method name
+#: ../src/Rest/Endpoint/EndpointAbstract.php:106, ../src/Rest/Endpoint/EndpointAbstract.php:208
+msgid "Abstract class method '%s' must be defined by inheriting class."
+msgstr ""
+
+#: ../src/Rest/Endpoint/EndpointAbstract.php:211
+msgid "Not Implemented"
+msgstr ""
+
+#: ../src/Rest/Endpoint/EndpointAbstract.php:212
+msgid "This call is not available."
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:104
+msgid "Application Screened: Add Candidate and Apply to Job(s)"
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:109
+msgid "Application Screened: Add Candidate"
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:129
+msgid "Application Screened: Marked for Delete"
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:113
+msgid "Application deleted due to Privacy and Data Storage settings. Removing local candidate."
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:115
+msgid "Deleted"
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:117
+msgid "Application Screened: Deleted"
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:135
+msgid "Application Screened: Reset Actions"
+msgstr ""
+
+#: ../src/Rest/Endpoint/SubmissionScreening.php:190
+msgid "You can close this window/tab now."
+msgstr ""
+
+#: ../src/Rest/Schema/JobListings.php:48
+msgid "Search job listings by keyword, or leave blank to retrieve all job listings"
+msgstr ""
+
+#: ../src/Rest/Schema/JobListings.php:54, ../src/Rest/Schema/JobListings.php:84
+msgid "Determine which job fields should be returned with a comma separated list"
+msgstr ""
+
+#: ../src/Rest/Schema/JobListings.php:60, ../src/Rest/Schema/JobListings.php:90
+msgid "If description is included in the fields parameter, use this parameter to determine the length of the description returned. Accepts integer for number of characters, 'excerpt' which is 240 characters, or 'full' which is the full Description with formatting."
+msgstr ""
+
+#: ../src/Rest/Schema/SubmissionScreening.php:48
+msgid "The WordPress Post ID for the Matador Jobs Application (Submission) Post to have submission screening actions taken on it."
+msgstr ""
+
+#: ../src/Rest/Schema/SubmissionScreening.php:54
+msgid "The security hash for the Submission Post. Used to validate the action is from a valid user."
+msgstr ""
+
+#: ../src/Rest/Schema/SubmissionScreening.php:60
+msgid "The submission screening action to apply."
+msgstr ""
+
+#: ../src/Rest/Schema/SubmissionScreening.php:82
+msgid "The URL to redirect the user to."
+msgstr ""
+
+#: ../src/Rest/Schema/Sync.php:49
+msgid "Call a specific sync, or leave blank to run next scheduled sync or continuation."
+msgstr ""
+
+#: ../src/Rest/Schema/Sync.php:58
+msgid "Whether to break cache on certain syncs. Default `false`."
+msgstr ""
+
+#. translators: placeholder for the name of the 1: Sync Task Name.
+#: ../src/Sync/Abstracts/Task.php:133
+msgid "Starting Matador Sync (Experimental) Task: %1$s"
+msgstr ""
+
+#: ../src/Sync/Abstracts/Task.php:130
+msgid "Continuing a Matador Sync (Experimental) Task: %1$s"
+msgstr ""
+
+#. translators: placeholder for the name of the 1: Sync Task Name and 2: Sync Subtask Name.
+#: ../src/Sync/Abstracts/Task.php:147
+msgid "Running Sync Task \"%1$s\" SubTask \"%2$s\""
+msgstr ""
+
+#. translators: placeholder for the name of the 1: Sync Task Name and 2: Sync Subtask Name.
+#: ../src/Sync/Abstracts/Task.php:156
+msgid "Sync Task \"%1$s\" SubTask \"%2$s\" cannot run due to missing callable. Will skip."
+msgstr ""
+
+#. translators: Placeholder 1 for the name of the completed sync task.
+#: ../src/Sync/Abstracts/Task.php:198
+msgid "Completed Matador Sync (Experimental) Task: %1$s"
+msgstr ""
+
+#: ../src/Sync/Bullhorn/Jobs.php:537
+msgid "Sync found %1$s jobs on remote, of which %2$s are new, %3$s require an update, and %4$s require no update. Further, %5$s are expired and will be removed."
+msgstr ""
+
+#: ../src/Sync/Bullhorn/Jobs.php:570
+msgid "The following jobs are deemed expired, but will not be removed due to user filter: %1$s."
+msgstr ""
+
+#: ../src/Sync/Bullhorn/Jobs.php:586
+msgid "Deleting Expired Jobs with WordPress IDs of %1$s."
+msgstr ""
+
+#: ../src/Sync/Traits/LocalJobs.php:259
+msgid "Deleting Duplicate Jobs with WordPress IDs of %1$s."
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/JobListings.php:155, ../src/Rest/Endpoint/Jobs/JobListings.php:214
+msgid "No job ID detected, please provide the WordPress ID of a job listing"
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/JobListings.php:282
+msgid "Invalid include argument provided, accepted values are all, meta, and tax-terms"
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/JobListings.php:318, ../src/Rest/Endpoint/Jobs/JobListings.php:358
+msgid "Unable to retrieve job taxonomies"
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/JobListings.php:325, ../src/Rest/Endpoint/Jobs/JobListings.php:365
+msgid "No job taxonomies were found"
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/JobListings.php:338, ../src/Rest/Endpoint/Jobs/JobListings.php:345
+msgid "Unable to retrieve job taxonomy terms"
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/PostType.php:92
+msgid "Failed to retrieve the post type for the job post type."
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/Taxonomies.php:101
+msgid "Failed to retrieve taxonomies for the job post type."
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/Taxonomies.php:130
+msgid "Failed to retrieve taxonomy for the job post type due to internal error."
+msgstr ""
+
+#: ../src/Rest/Endpoint/Jobs/Taxonomies.php:169
+msgid "Taxonomy for the job post type not found."
+msgstr ""
+
+#: ../src/Editors/Blocks/build/jobs-search-id/render.php:85, ../src/Editors/Blocks/src/jobs-search-id/render.php:85, ../templates/parts/jobs-search-field-id.php:46, ../templates/parts/jobs-search-field-id.php:73
+msgid "Job ID"
+msgstr ""
+
+#: ../src/Editors/Blocks/build/jobs-search-keyword/render.php:83, ../src/Editors/Blocks/src/jobs-search-keyword/render.php:83, ../templates/parts/jobs-search-field-keyword.php:45
+msgid "Key Word or Key Words"
+msgstr ""
+
+#: ../src/Editors/Blocks/build/jobs-search-reset/render.php:71, ../src/Editors/Blocks/src/jobs-search-reset/render.php:71, ../templates/parts/jobs-search-field-reset.php:48
+msgid "Clear"
+msgstr ""
+
+#: ../templates/application.php:168
+msgid "No fields passed to form. Set default fields in the Matador settings."
+msgstr ""
+
+#: ../templates/application.php:144
+msgid "Submit Application"
+msgstr ""
+
+#: ../templates/application.php:156
+msgid "We are uploading your application. It may take a few moments to read your resume. Please wait!"
+msgstr ""
+
+#: ../templates/general-application-link.php:48
+msgid "Submit a General Application"
+msgstr ""
+
+#: ../templates/job-aside-empty.php:33
+msgid "No Job Found"
+msgstr ""
+
+#: ../templates/job-aside-empty.php:36
+msgid "We're sorry. We were tying to show you an awesome job, but the position is no longer accepting applicants."
+msgstr ""
+
+#: ../templates/jobs-empty.php:57
+msgid "We are sorry, but there are currently no jobs to show."
+msgstr ""
+
+#: ../templates/jobs-pagination.php:28
+msgid "Page "
+msgstr ""
+
+#: ../templates/jobs-select.php:50
+msgid "Select a Job"
+msgstr ""
+
+#: ../templates/jobs-table.php:95
+msgid "Sort the %s column in ascending order"
+msgstr ""
+
+#: ../templates/jobs-table.php:103
+msgid "Sort the %s column in descending order"
+msgstr ""
+
+#: ../templates/jobs-taxonomies-datalist.php:73, ../templates/jobs-taxonomies-select.php:77
+msgid "View jobs in this"
+msgstr ""
+
+#: ../templates/jobs-taxonomies-datalist.php:71, ../templates/jobs-taxonomies-select.php:75
+msgid "Limit jobs to these"
+msgstr ""
+
+#: ../templates/jobs-taxonomies-datalist.php:69, ../templates/jobs-taxonomies-select.php:73
+msgid "Limit jobs to this"
+msgstr ""
+
+#: ../templates/template-actions-filters.php:53
+msgid "Apply to:"
+msgstr ""
+
+#: ../templates/template-actions-filters.php:75
+msgid "Thank you for your application to: "
+msgstr ""
+
+#: ../templates/admin/developer-main.php:25
+msgid "Matador Developer Tools"
+msgstr ""
+
+#: ../templates/admin/developer-main.php:27
+msgid "The following developer and debugging tools are available."
+msgstr ""
+
+#: ../templates/admin/developer-main.php:28
+msgid "Additional tools may be added with extensions."
+msgstr ""
+
+#: ../templates/admin/matador-credits.php:27
+msgid "Job Board Powered by"
+msgstr ""
+
+#: ../templates/emails/admin-notification-bullhorn-disconnected.php:53, ../templates/emails/administrator-notice-consent-object-permission.php:49, ../templates/emails/administrator-notice-cron.php:48, ../templates/emails/administrator-notice-general.php:53
+msgid "Notice for"
+msgstr ""
+
+#: ../templates/emails/admin-notification-bullhorn-disconnected.php:55, ../templates/emails/administrator-notice-consent-object-permission.php:51, ../templates/emails/administrator-notice-cron.php:50, ../templates/emails/administrator-notice-general.php:55
+msgid "Hello Administrator"
+msgstr ""
+
+#: ../templates/emails/admin-notification-bullhorn-disconnected.php:57
+msgid "Matador Jobs Plugin on is experiencing a connection issue on your site that requires your intervention."
+msgstr ""
+
+#: ../templates/emails/admin-notification-bullhorn-disconnected.php:59
+msgid "Matador Jobs sends this email to administrators after three consecutive connection failures, and once daily thereafter."
+msgstr ""
+
+#: ../templates/emails/admin-notification-bullhorn-disconnected.php:61, ../templates/emails/administrator-notice-general.php:61
+msgid "Below is a copy of the error message, which may be helpful in resolving the issue."
+msgstr ""
+
+#: ../templates/emails/admin-notification-bullhorn-disconnected.php:66
+msgid "For advice on resolving connection issues, review our help document on the topic."
+msgstr ""
+
+#: ../templates/emails/admin-notification-bullhorn-disconnected.php:67, ../templates/emails/administrator-notice-cron.php:58, ../templates/emails/administrator-notice-general.php:67
+msgid "Go to help docs."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:54
+msgid "The Matador Jobs Plugin is unable to save Candidate Consent data due to a permissions issue."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:55
+msgid "To minimize disruptions, for the next 24 hours, new applications will continue to be processed into Bullhorn without Candidate Consent data."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:56
+msgid "We strongly recommend you resolve this issue as soon as possible to remain compliant with user data privacy and consent law, regulations, and policies."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:60
+msgid "For more information on this issue, including how to resolve it, please visit our help documentation article on the topic."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:64
+msgid "If after following the instructions in the help document, you determine you need to contact Bullhorn support, the following information will be required."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:68
+msgid "API Client ID"
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:71
+msgid "API Username"
+msgstr ""
+
+#: ../templates/emails/administrator-notice-consent-object-permission.php:84
+msgid "Consent Object \"Name\""
+msgstr ""
+
+#: ../templates/emails/administrator-notice-cron.php:52
+msgid "Matador Jobs Plugin on is experiencing a cron issue on your site that requires your intervention."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-cron.php:54
+msgid "Matador Jobs sends this email to administrators after a cron task, which includes your regular sync to Bullhorn, is at least 10 minutes late, and once daily thereafter."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-cron.php:57
+msgid "For advice on resolving cron issues, review our help document on the topic."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-general.php:57
+msgid "Matador Jobs Plugin on is experiencing am issue on your site that requires your intervention."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-general.php:59
+msgid "Matador Jobs sends this email to administrators after multiple failures, and once daily thereafter."
+msgstr ""
+
+#: ../templates/emails/administrator-notice-general.php:66
+msgid "For advice on resolving connection issues, review our help documentation."
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-candidate.php:74
+msgid "Hello"
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-candidate.php:77
+msgid "Thank you for your application with {{sitename}}."
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-candidate.php:82
+msgid "We received your application for the following role(s):"
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-candidate.php:87
+msgid "Below is a copy of the information you provided during your application:"
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-candidate.php:91
+msgid "We will review your application and reach out if we find a match or require more information."
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-recruiter.php:86
+msgid "Hello!"
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-recruiter.php:90
+msgid "A new application was submitted on your website for the following role(s):"
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-recruiter.php:97
+msgid "A new general application was submitted on your website."
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-recruiter.php:101
+msgid "Below are the applicant's application responses:"
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-recruiter.php:107
+msgid "Open candidate record in Bullhorn"
+msgstr ""
+
+#: ../templates/emails/application-confirmation-for-recruiter.php:113
+msgid "Action"
+msgstr ""
+
+#: ../templates/form-fields/field-file.php:71, ../templates/form-fields/field-files.php:69
+msgid "files selected"
+msgstr ""
+
+#: ../templates/parts/jobs-orderby-form.php:40, ../templates/parts/jobs-orderby-form.php:44
+msgid "Order results by"
+msgstr ""
+
+#: ../templates/parts/jobs-orderby-form.php:51, ../templates/parts/jobs-orderby-form.php:52
+msgid "Select an option to order the job results"
+msgstr ""
+
+#: ../templates/parts/jobs-orderby-form.php:66
+msgid "Re-order Jobs"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-all.php:76
+msgid "View all jobs"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-all.php:74
+msgid "Showing jobs from all %s"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-all.php:71
+msgid "Show jobs from all %s"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-all.php:100
+msgid "All Jobs"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-all.php:98, ../templates/parts/jobs-taxonomies-select-all.php:54
+msgid "All"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-all.php:96
+msgid "Deselect All"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-term.php:63
+msgid "View jobs filed under"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-term.php:61
+msgid "Show jobs filed under"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-list-term.php:59
+msgid "Hide jobs filed under"
+msgstr ""
+
+#: ../templates/parts/jobs-taxonomies-select-all.php:52
+msgid "Show All"
+msgstr ""
+
+#: ../templates/parts/the-job-confirmation.php:28
+msgid "Thank you for your application."
+msgstr ""
+
+#: ../templates/parts/the-job-confirmation.php:39
+msgid "We will be getting back with you shortly. In the meanwhile, try reviewing our other positions."
+msgstr ""

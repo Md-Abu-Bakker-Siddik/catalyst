@@ -1,0 +1,58 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/jobs-search-id",
+  "version": "1.0.0",
+  "title": "Job Search ATS ID Field",
+  "category": "matador-jobs",
+  "icon": "search",
+  "description": "The ATS ID field for the jobs search",
+  "usesContext": [
+    "matador-jobs/searchFieldInputsPadding",
+    "matador-jobs/searchFieldInputsMargin"
+  ],
+  "example": {},
+  "supports": {},
+  "attributes": {
+    "placeholder": {
+      "type": "string",
+      "default": "Job ID"
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "inputTextColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputBackgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputPadding": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    },
+    "inputMargin": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    }
+  },
+  "textdomain": "matador-jobs",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

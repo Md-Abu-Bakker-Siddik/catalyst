@@ -1,0 +1,94 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/job-description",
+  "version": "1.0.0",
+  "title": "Job Description",
+  "category": "matador-jobs",
+  "icon": "text",
+  "description": "Display the job description",
+  "usesContext": [
+    "postId"
+  ],
+  "example": {
+    "postId": null,
+    "descriptionContent": "This is where the job description will appear. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed vel dui id neque eleifend commodo. Maecenas auctor libero vel neque dignissim, et iaculis lectus ultricies. Donec vel consectetur neque. Nulla facilisi. Nulla facilisi.",
+    "limit": 200,
+    "isLimited": true
+  },
+  "supports": {
+    "anchor": true,
+    "align": true,
+    "ariaLabel": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true,
+      "backgroundPosition": true,
+      "backgroundRepeat": true
+    },
+    "color": {
+      "background": true,
+      "button": true,
+      "gradients": true,
+      "heading": true,
+      "link": true,
+      "text": true
+    },
+    "dimensions": {
+      "aspectRatio": true,
+      "minHeight": true
+    },
+    "filter": {
+      "duotone": true
+    },
+    "position": {
+      "sticky": true
+    },
+    "shadow": true,
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "textAlign": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalTextTransform": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    },
+    "html": false
+  },
+  "attributes": {
+    "postId": {
+      "type": "integer"
+    },
+    "limit": {
+      "type": "integer",
+      "default": 160
+    },
+    "descriptionContent": {
+      "type": "string",
+      "default": "This is where the job description will appear. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed hendrerit magna vitae lectus tincidunt, quis aliquam ex ullamcorper. Nullam eget justo eget nisl faucibus hendrerit nec nec nisi. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Integer id dolor ut urna convallis efficitur. Ut volutpat ullamcorper libero, quis malesuada felis finibus ut."
+    },
+    "isLimited": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "textdomain": "matador-jobs",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

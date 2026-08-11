@@ -1,0 +1,186 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/job-field",
+  "version": "1.0.0",
+  "title": "Job Field",
+  "category": "matador-jobs",
+  "icon": "info",
+  "description": "Display a specific job field",
+  "usesContext": [
+    "postId"
+  ],
+  "supports": {
+    "anchor": true,
+    "align": true,
+    "ariaLabel": true,
+    "background": {
+      "backgroundImage": true,
+      "backgroundSize": true,
+      "backgroundPosition": true,
+      "backgroundRepeat": true
+    },
+    "color": {
+      "background": true,
+      "button": true,
+      "gradients": true,
+      "heading": true,
+      "link": true,
+      "text": true
+    },
+    "dimensions": {
+      "aspectRatio": true,
+      "minHeight": true
+    },
+    "filter": {
+      "duotone": true
+    },
+    "position": {
+      "sticky": true
+    },
+    "shadow": true,
+    "spacing": {
+      "margin": true,
+      "padding": true,
+      "blockGap": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true,
+      "textAlign": true,
+      "__experimentalTextDecoration": true,
+      "__experimentalFontFamily": true,
+      "__experimentalFontWeight": true,
+      "__experimentalLetterSpacing": true,
+      "__experimentalTextTransform": true
+    },
+    "__experimentalBorder": {
+      "color": true,
+      "radius": true,
+      "style": true,
+      "width": true
+    },
+    "html": false
+  },
+  "variations": [
+    {
+      "name": "matador/job-field",
+      "title": "Job Field",
+      "isDefault": true,
+      "scope": [
+        "inserter",
+        "block"
+      ],
+      "attributes": {
+        "selectedField": ""
+      },
+      "icon": "info",
+      "isActive": [
+        "selectedMeta"
+      ],
+      "example": {
+        "selectedField": "example-field",
+        "fieldValue": "",
+        "postId": null,
+        "displayLabel": ""
+      }
+    },
+    {
+      "name": "matador/job-location",
+      "title": "Job Location",
+      "isDefault": false,
+      "scope": [
+        "inserter",
+        "block"
+      ],
+      "attributes": {
+        "selectedField": "location"
+      },
+      "icon": "location",
+      "isActive": [
+        "selectedMeta"
+      ],
+      "example": {
+        "selectedField": "location",
+        "fieldValue": "",
+        "postId": null,
+        "displayLabel": "Location"
+      }
+    },
+    {
+      "name": "matador/job-category",
+      "title": "Job Category",
+      "isDefault": false,
+      "attributes": {
+        "selectedField": "category"
+      },
+      "icon": "category",
+      "isActive": [
+        "selectedMeta"
+      ],
+      "example": {
+        "selectedField": "category",
+        "fieldValue": "",
+        "postId": null,
+        "displayLabel": ""
+      }
+    },
+    {
+      "name": "matador/job-employment-type",
+      "title": "Job Employment Type",
+      "isDefault": false,
+      "attributes": {
+        "selectedField": "employmentType"
+      },
+      "icon": "media-document",
+      "isActive": [
+        "selectedMeta"
+      ],
+      "example": {
+        "selectedField": "employmentType",
+        "fieldValue": "",
+        "postId": null,
+        "displayLabel": ""
+      }
+    },
+    {
+      "name": "matador/job-ats-id",
+      "title": "Job ATS ID",
+      "isDefault": false,
+      "attributes": {
+        "selectedField": "externalId"
+      },
+      "icon": "info",
+      "isActive": [
+        "selectedMeta"
+      ],
+      "example": {
+        "selectedField": "externalId",
+        "fieldValue": "",
+        "postId": null,
+        "displayLabel": ""
+      }
+    }
+  ],
+  "attributes": {
+    "selectedField": {
+      "type": "string"
+    },
+    "fieldValue": {
+      "type": "string"
+    },
+    "postId": {
+      "type": "integer"
+    },
+    "displayLabel": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "textdomain": "matador-jobs",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "matador-jobs/jobs-search-keyword",
+  "version": "1.0.0",
+  "title": "Job Search Keyword Field",
+  "category": "matador-jobs",
+  "icon": "search",
+  "description": "The keyword field for the jobs search",
+  "usesContext": [
+    "matador-jobs/searchFieldInputsPadding"
+  ],
+  "example": {},
+  "supports": {},
+  "attributes": {
+    "placeholder": {
+      "type": "string",
+      "default": "Search Jobs"
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    },
+    "inputTextColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputBackgroundColor": {
+      "type": "string",
+      "default": ""
+    },
+    "inputPadding": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    },
+    "inputMargin": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "left": "",
+        "right": "",
+        "bottom": ""
+      }
+    }
+  },
+  "textdomain": "matador-jobs",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "viewScript": "file:./view.js"
+}
